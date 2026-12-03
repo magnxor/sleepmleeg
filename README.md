@@ -85,6 +85,10 @@ Em ambas as bases, a CNN+LSTM teve o melhor F1-macro e o melhor F1 do N1. O Rand
 As previsões fora da dobra estão versionadas em `resultados/`:
 `resultados/sleepedf78/classicos/pred_*.npz` (modelos clássicos, 195.462 épocas), `resultados/sleepedf78/kaggle/seed*/**/predicoes_oof.npz` (CNN e CNN+LSTM, sementes 42, 43 e 44) e `resultados/estatistica/*.npz` (Sleep-EDF-20). Com elas, `python codigo/estat78.py` e `python codigo/estat78_sujeitos.py` rodam sem retreinar. `estat78.py` também lê `kaggle_dataset78/folds78.json` (versionado; é o arquivo gerado por `prep78.py`, com as dobras fixas por sujeito). Os pesos das redes e os dados da Sleep-EDF não estão aqui.
 
+## Análise de sensibilidade ao tamanho do contexto (±7 épocas)
+
+`codigo/sens_contexto.py BASE 7 MODELO...` refaz RF e SVMs com ±7 épocas de contexto (285 características) e `codigo/sens_bootstrap.py BASE` calcula a diferença para a CNN+LSTM com bootstrap por sujeito. Resultados em `resultados/sensibilidade_contexto/`. Sleep-EDF-20: RF ±7 com acurácia 0,8171, F1-macro 0,7229 e F1 do N1 0,2519; SVM linear ±7 com 0,8085, 0,7486 e 0,4309; SVM RBF ±7 com 0,7979, 0,7475 e 0,4287. Sleep-EDF-78: RF ±7 com 0,7797, 0,6966 e 0,3206. Na Sleep-EDF-20, a diferença da CNN+LSTM para os dois SVMs com ±7 tem IC95% que inclui zero; para o RF, a vantagem em F1-macro e N1 se mantém. SVM RBF e SVM linear ±7 na Sleep-EDF-78 não foram executados (tempo de CPU).
+
 ## Estrutura
 
 ```

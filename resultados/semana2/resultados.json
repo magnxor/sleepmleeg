@@ -1,0 +1,539 @@
+{
+  "protocolo": "mesmo da Semana 1: Sleep-EDF SC, Fpz-Cz, 0,3-35 Hz, épocas 30 s, corte de vigília 30 min, GroupKFold por sujeito, seed 42, mesmos sujeitos/folds",
+  "n_sujeitos": 20,
+  "sujeitos": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "n_registros_noites": 39,
+  "n_epocas": 42307,
+  "folds_teste": {
+    "0": [
+      13,
+      14,
+      16,
+      19
+    ],
+    "1": [
+      5,
+      8,
+      11,
+      17
+    ],
+    "2": [
+      0,
+      6,
+      10,
+      15
+    ],
+    "3": [
+      3,
+      4,
+      9,
+      12
+    ],
+    "4": [
+      1,
+      2,
+      7,
+      18
+    ]
+  },
+  "escalonamento": "StandardScaler ajustado SÓ no treino de cada dobra (sem vazamento)",
+  "subamostragem": false,
+  "motivo_sem_subamostragem": "microbenchmark: SVC-RBF com 15 mil épocas de treino coube em ~2,4 s; o treino completo (~34 mil) cabe no tempo",
+  "semente": 42,
+  "versoes": {
+    "python": "3.13.5",
+    "sklearn": "1.9.1",
+    "numpy": "2.5.4",
+    "pandas": "3.1.1"
+  },
+  "tempo_execucao_s": 290.9,
+  "rf_semana1_referencia": {
+    "RF_baseline": {
+      "acuracia": 0.782730990143475,
+      "f1_macro": 0.6926709092925936,
+      "kappa": 0.7026456786579383
+    },
+    "RF_contexto_pm2": {
+      "acuracia": 0.8151842484695204,
+      "f1_macro": 0.7273857571728362,
+      "kappa": 0.7457393104606518
+    }
+  },
+  "resultados": [
+    {
+      "modelo": "SVM_linear_baseline",
+      "tipo": "linear",
+      "n_features": 19,
+      "treino": "completo (sem subamostragem)",
+      "hiperparametros": {
+        "class_weight": "balanced",
+        "max_iter": 8000,
+        "dual": "auto"
+      },
+      "acuracia": 0.7563523766752547,
+      "f1_macro": 0.6716019190376197,
+      "kappa": 0.6703165408946159,
+      "f1_por_classe": {
+        "W": 0.7678614097968937,
+        "N1": 0.2528554549035053,
+        "N2": 0.8482023572722145,
+        "N3": 0.827597482220224,
+        "REM": 0.6614928909952607
+      },
+      "por_fold_media_dp": {
+        "acuracia": [
+          0.7564784124665557,
+          0.04638481161153792
+        ],
+        "f1_macro": [
+          0.67058458384352,
+          0.04596747639865082
+        ],
+        "kappa": [
+          0.6697053467793639,
+          0.05967353316694678
+        ]
+      },
+      "tempo_total_s": 3.0,
+      "folds": [
+        {
+          "fold": 0,
+          "sujeitos_teste": [
+            13,
+            14,
+            16,
+            19
+          ],
+          "n_epocas_teste": 7940,
+          "n_epocas_treino": 34367,
+          "tempo_s": 0.66,
+          "acuracia": 0.785264483627204,
+          "f1_macro": 0.7036751284630632,
+          "kappa": 0.6982043092867566
+        },
+        {
+          "fold": 1,
+          "sujeitos_teste": [
+            5,
+            8,
+            11,
+            17
+          ],
+          "n_epocas_teste": 8611,
+          "n_epocas_treino": 33696,
+          "tempo_s": 0.52,
+          "acuracia": 0.6988735338520498,
+          "f1_macro": 0.6075106986412013,
+          "kappa": 0.6041358587922967
+        },
+        {
+          "fold": 2,
+          "sujeitos_teste": [
+            0,
+            6,
+            10,
+            15
+          ],
+          "n_epocas_teste": 8737,
+          "n_epocas_treino": 33570,
+          "tempo_s": 0.61,
+          "acuracia": 0.8310632940368547,
+          "f1_macro": 0.738994361593619,
+          "kappa": 0.7719350894740726
+        },
+        {
+          "fold": 3,
+          "sujeitos_teste": [
+            3,
+            4,
+            9,
+            12
+          ],
+          "n_epocas_teste": 8563,
+          "n_epocas_treino": 33744,
+          "tempo_s": 0.59,
+          "acuracia": 0.733037486862081,
+          "f1_macro": 0.6453070406451841,
+          "kappa": 0.6294016816344705
+        },
+        {
+          "fold": 4,
+          "sujeitos_teste": [
+            1,
+            2,
+            7,
+            18
+          ],
+          "n_epocas_teste": 8456,
+          "n_epocas_treino": 33851,
+          "tempo_s": 0.67,
+          "acuracia": 0.7341532639545885,
+          "f1_macro": 0.6574356898745328,
+          "kappa": 0.6448497947092224
+        }
+      ]
+    },
+    {
+      "modelo": "SVM_RBF_baseline",
+      "tipo": "rbf",
+      "n_features": 19,
+      "treino": "completo (sem subamostragem)",
+      "hiperparametros": {
+        "C": 1.0,
+        "gamma": "scale",
+        "kernel": "rbf",
+        "class_weight": "balanced"
+      },
+      "acuracia": 0.7510813813316946,
+      "f1_macro": 0.6944970065921133,
+      "kappa": 0.6703250937050208,
+      "f1_por_classe": {
+        "W": 0.7822539520652728,
+        "N1": 0.3240797358444417,
+        "N2": 0.8435294480229297,
+        "N3": 0.8439110824742269,
+        "REM": 0.6787108145536951
+      },
+      "por_fold_media_dp": {
+        "acuracia": [
+          0.7513762098696007,
+          0.05549807334407335
+        ],
+        "f1_macro": [
+          0.693312552349641,
+          0.054288276325760776
+        ],
+        "kappa": [
+          0.6699507510460176,
+          0.07008360584820816
+        ]
+      },
+      "tempo_total_s": 89.0,
+      "folds": [
+        {
+          "fold": 0,
+          "sujeitos_teste": [
+            13,
+            14,
+            16,
+            19
+          ],
+          "n_epocas_teste": 7940,
+          "n_epocas_treino": 34367,
+          "tempo_s": 19.04,
+          "acuracia": 0.7875314861460957,
+          "f1_macro": 0.718486686280844,
+          "kappa": 0.7104659637801778
+        },
+        {
+          "fold": 1,
+          "sujeitos_teste": [
+            5,
+            8,
+            11,
+            17
+          ],
+          "n_epocas_teste": 8611,
+          "n_epocas_treino": 33696,
+          "tempo_s": 17.1,
+          "acuracia": 0.6761119498316107,
+          "f1_macro": 0.60926578616839,
+          "kappa": 0.5831894737777474
+        },
+        {
+          "fold": 2,
+          "sujeitos_teste": [
+            0,
+            6,
+            10,
+            15
+          ],
+          "n_epocas_teste": 8737,
+          "n_epocas_treino": 33570,
+          "tempo_s": 19.28,
+          "acuracia": 0.8317500286139408,
+          "f1_macro": 0.7703195131903058,
+          "kappa": 0.7761154691023802
+        },
+        {
+          "fold": 3,
+          "sujeitos_teste": [
+            3,
+            4,
+            9,
+            12
+          ],
+          "n_epocas_teste": 8563,
+          "n_epocas_treino": 33744,
+          "tempo_s": 16.22,
+          "acuracia": 0.7071119934602359,
+          "f1_macro": 0.6625199438383118,
+          "kappa": 0.6059070622740494
+        },
+        {
+          "fold": 4,
+          "sujeitos_teste": [
+            1,
+            2,
+            7,
+            18
+          ],
+          "n_epocas_teste": 8456,
+          "n_epocas_treino": 33851,
+          "tempo_s": 17.39,
+          "acuracia": 0.7543755912961211,
+          "f1_macro": 0.7059708322703531,
+          "kappa": 0.6740757862957341
+        }
+      ]
+    },
+    {
+      "modelo": "SVM_linear_contexto_pm2",
+      "tipo": "linear",
+      "n_features": 95,
+      "treino": "completo (sem subamostragem)",
+      "hiperparametros": {
+        "class_weight": "balanced",
+        "max_iter": 8000,
+        "dual": "auto"
+      },
+      "acuracia": 0.7963693951355567,
+      "f1_macro": 0.7292687190848857,
+      "kappa": 0.7244896968941024,
+      "f1_por_classe": {
+        "W": 0.8212753097612572,
+        "N1": 0.3819257665411512,
+        "N2": 0.8652887932305333,
+        "N3": 0.8427786434839662,
+        "REM": 0.7350750824075204
+      },
+      "por_fold_media_dp": {
+        "acuracia": [
+          0.7963724662319152,
+          0.04515003372907765
+        ],
+        "f1_macro": [
+          0.7280047018998612,
+          0.048295039095410726
+        ],
+        "kappa": [
+          0.7235330255583248,
+          0.05912992589902741
+        ]
+      },
+      "tempo_total_s": 30.0,
+      "folds": [
+        {
+          "fold": 0,
+          "sujeitos_teste": [
+            13,
+            14,
+            16,
+            19
+          ],
+          "n_epocas_teste": 7940,
+          "n_epocas_treino": 34367,
+          "tempo_s": 6.26,
+          "acuracia": 0.815743073047859,
+          "f1_macro": 0.7458277781340019,
+          "kappa": 0.74226067806257
+        },
+        {
+          "fold": 1,
+          "sujeitos_teste": [
+            5,
+            8,
+            11,
+            17
+          ],
+          "n_epocas_teste": 8611,
+          "n_epocas_treino": 33696,
+          "tempo_s": 4.11,
+          "acuracia": 0.7400998722564162,
+          "f1_macro": 0.6603074335887247,
+          "kappa": 0.6583848126262462
+        },
+        {
+          "fold": 2,
+          "sujeitos_teste": [
+            0,
+            6,
+            10,
+            15
+          ],
+          "n_epocas_teste": 8737,
+          "n_epocas_treino": 33570,
+          "tempo_s": 6.41,
+          "acuracia": 0.8724962801877074,
+          "f1_macro": 0.8067620403507118,
+          "kappa": 0.8277218455482207
+        },
+        {
+          "fold": 3,
+          "sujeitos_teste": [
+            3,
+            4,
+            9,
+            12
+          ],
+          "n_epocas_teste": 8563,
+          "n_epocas_treino": 33744,
+          "tempo_s": 6.21,
+          "acuracia": 0.7701740044376971,
+          "f1_macro": 0.7051478036803023,
+          "kappa": 0.6811798581305778
+        },
+        {
+          "fold": 4,
+          "sujeitos_teste": [
+            1,
+            2,
+            7,
+            18
+          ],
+          "n_epocas_teste": 8456,
+          "n_epocas_treino": 33851,
+          "tempo_s": 7.01,
+          "acuracia": 0.783349101229896,
+          "f1_macro": 0.7219784537455655,
+          "kappa": 0.7081179334240091
+        }
+      ]
+    },
+    {
+      "modelo": "SVM_RBF_contexto_pm2",
+      "tipo": "rbf",
+      "n_features": 95,
+      "treino": "completo (sem subamostragem)",
+      "hiperparametros": {
+        "C": 1.0,
+        "gamma": "scale",
+        "kernel": "rbf",
+        "class_weight": "balanced"
+      },
+      "acuracia": 0.7904365707802491,
+      "f1_macro": 0.7404866055481,
+      "kappa": 0.7209816871981014,
+      "f1_por_classe": {
+        "W": 0.8356612558198062,
+        "N1": 0.41078405834852827,
+        "N2": 0.8538075695394437,
+        "N3": 0.8575803981623277,
+        "REM": 0.7445997458703939
+      },
+      "por_fold_media_dp": {
+        "acuracia": [
+          0.7906267679326471,
+          0.057601968989013236
+        ],
+        "f1_macro": [
+          0.7393337663016282,
+          0.058970630570681734
+        ],
+        "kappa": [
+          0.7207543242195408,
+          0.07287730451506534
+        ]
+      },
+      "tempo_total_s": 165.5,
+      "folds": [
+        {
+          "fold": 0,
+          "sujeitos_teste": [
+            13,
+            14,
+            16,
+            19
+          ],
+          "n_epocas_teste": 7940,
+          "n_epocas_treino": 34367,
+          "tempo_s": 33.95,
+          "acuracia": 0.8193954659949623,
+          "f1_macro": 0.7579742894346759,
+          "kappa": 0.7519108174432191
+        },
+        {
+          "fold": 1,
+          "sujeitos_teste": [
+            5,
+            8,
+            11,
+            17
+          ],
+          "n_epocas_teste": 8611,
+          "n_epocas_treino": 33696,
+          "tempo_s": 32.02,
+          "acuracia": 0.7060736267564742,
+          "f1_macro": 0.6443823990485138,
+          "kappa": 0.6216032661536752
+        },
+        {
+          "fold": 2,
+          "sujeitos_teste": [
+            0,
+            6,
+            10,
+            15
+          ],
+          "n_epocas_teste": 8737,
+          "n_epocas_treino": 33570,
+          "tempo_s": 35.98,
+          "acuracia": 0.8754721300217466,
+          "f1_macro": 0.8236703900377575,
+          "kappa": 0.8334144309730339
+        },
+        {
+          "fold": 3,
+          "sujeitos_teste": [
+            3,
+            4,
+            9,
+            12
+          ],
+          "n_epocas_teste": 8563,
+          "n_epocas_treino": 33744,
+          "tempo_s": 31.63,
+          "acuracia": 0.7538245941842812,
+          "f1_macro": 0.7143497960352924,
+          "kappa": 0.6662964601861527
+        },
+        {
+          "fold": 4,
+          "sujeitos_teste": [
+            1,
+            2,
+            7,
+            18
+          ],
+          "n_epocas_teste": 8456,
+          "n_epocas_treino": 33851,
+          "tempo_s": 31.9,
+          "acuracia": 0.798368022705771,
+          "f1_macro": 0.7562919569519014,
+          "kappa": 0.7305466463416229
+        }
+      ]
+    }
+  ]
+}

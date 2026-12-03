@@ -1,0 +1,7 @@
+familia,variante,id,acuracia,f1_macro,kappa,f1_N1,acuracia_dobras,f1_macro_dobras,kappa_dobras,f1_N1_dobras
+RF,sem contexto (features da época),RF_baseline,0.7827,0.6927,0.7026,0.2474,0.7828 ± 0.0418,0.6901 ± 0.0452,0.7017 ± 0.0568,0.2415 ± 0.0747
+RF,contexto ±2 épocas,RF_contexto_pm2,0.8152,0.7274,0.7457,0.2847,0.8152 ± 0.0430,0.7264 ± 0.0516,0.7448 ± 0.0586,0.2877 ± 0.1100
+SVM RBF,sem contexto,SVM_RBF_baseline,0.7511,0.6945,0.6703,0.3241,0.7514 ± 0.0555,0.6933 ± 0.0543,0.6700 ± 0.0701,0.3198 ± 0.0815
+SVM RBF,contexto ±2 épocas,SVM_RBF_contexto_pm2,0.7904,0.7405,0.721,0.4108,0.7906 ± 0.0576,0.7393 ± 0.0590,0.7207 ± 0.0729,0.4075 ± 0.0969
+CNN,"sinal bruto, 1 época",CNN_epoca,0.7334,0.6883,0.6519,0.322,0.7342 ± 0.0484,0.6873 ± 0.0434,0.6528 ± 0.0592,0.3188 ± 0.0886
+CNN+LSTM,sequência de 15 épocas,LSTM_seq_cnn,0.8084,0.7648,0.744,0.4373,0.8090 ± 0.0464,0.7646 ± 0.0444,0.7442 ± 0.0577,0.4397 ± 0.0950

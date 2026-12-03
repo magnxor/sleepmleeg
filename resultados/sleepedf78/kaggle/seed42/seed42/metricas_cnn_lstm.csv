@@ -1,0 +1,3 @@
+modelo,oficial_10_dobras,n_epocas,acuracia,f1_macro,kappa,f1_W,f1_N1,f1_N2,f1_N3,f1_REM,acuracia_media_dobras,acuracia_dp_dobras,f1_macro_media_dobras,f1_macro_dp_dobras,kappa_media_dobras,kappa_dp_dobras,f1_N1_media_dobras,f1_N1_dp_dobras
+CNN_epoca,True,195462,0.7072,0.6652,0.6187,0.8698,0.4163,0.7288,0.6497,0.6614,0.7074,0.0362,0.6655,0.0315,0.6188,0.0423,0.4147,0.0391
+LSTM_seq_cnn,True,195462,0.7945,0.7522,0.7258,0.9149,0.5162,0.7996,0.7077,0.8226,0.7946,0.0301,0.7529,0.0300,0.7258,0.0372,0.5168,0.0402

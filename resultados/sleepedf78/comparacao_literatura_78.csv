@@ -1,0 +1,8 @@
+trabalho,validacao,n_epocas,acuracia,f1_macro,kappa,f1_N1,fonte
+Este TCC: CNN+LSTM (semente 42),10 dobras por sujeito,195462.0,79.4,75.2,0.726,51.6,estatistica_sleepedf78 / tabela_modelos_sleepedf78.csv
+Este TCC: CNN+LSTM (média de 3 sementes),10 dobras por sujeito,195462.0,79.7,75.2,0.728,51.5,estatistica_sleepedf78.json
+"AttnSleep (Eldele et al., 2021), 1 época",20 dobras por sujeito,195479.0,81.3,75.1,0.74,42.0,"IEEE TNSRE 29:809-818, Tabelas I e V"
+"AttnSleep (Eldele et al., 2021), 3 épocas",20 dobras por sujeito,195479.0,82.9,78.1,0.77,47.4,"IEEE TNSRE 29:809-818, Tabela VI"
+"TinySleepNet (Supratak e Guo, 2020)",não conferido,,83.1,78.1,0.77,51.0,EMBC 2020:641-644; valores conferidos na tabela do WaveSleepNet (arXiv 2404.15342)
+"SleepTransformer (Phan et al., 2022), sem pré-treino",10 dobras por sujeito,,81.4,74.3,0.743,40.4,"IEEE TBME 69(8):2456-2467; arXiv 2105.11043, Tabela I"
+"DeepSleepNet (Supratak et al., 2017), relatado no AttnSleep",20 dobras por sujeito,195479.0,77.8,71.8,0.7,45.0,"AttnSleep, Tabela V"

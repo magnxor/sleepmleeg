@@ -1,0 +1,306 @@
+{
+  "base": "Sleep-EDF Expanded, Sleep Cassette (PhysioNet), via mne.datasets.sleep_physionet.age",
+  "n_sujeitos": 20,
+  "sujeitos": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "n_registros_noites": 39,
+  "registros": [
+    "SC4001E",
+    "SC4002E",
+    "SC4011E",
+    "SC4012E",
+    "SC4021E",
+    "SC4022E",
+    "SC4031E",
+    "SC4032E",
+    "SC4041E",
+    "SC4042E",
+    "SC4051E",
+    "SC4052E",
+    "SC4061E",
+    "SC4062E",
+    "SC4071E",
+    "SC4072E",
+    "SC4081E",
+    "SC4082E",
+    "SC4091E",
+    "SC4092E",
+    "SC4101E",
+    "SC4102E",
+    "SC4111E",
+    "SC4112E",
+    "SC4121E",
+    "SC4122E",
+    "SC4131E",
+    "SC4141E",
+    "SC4142E",
+    "SC4151E",
+    "SC4152E",
+    "SC4161E",
+    "SC4162E",
+    "SC4171E",
+    "SC4172E",
+    "SC4181E",
+    "SC4182E",
+    "SC4191E",
+    "SC4192E"
+  ],
+  "n_epocas": 42307,
+  "distribuicao_classes": {
+    "W": 8284,
+    "N1": 2804,
+    "N2": 17799,
+    "N3": 5703,
+    "REM": 7717
+  },
+  "canal": "EEG Fpz-Cz",
+  "epoca_s": 30.0,
+  "filtro_hz": [
+    0.3,
+    35.0
+  ],
+  "corte_vigilia_min": 30,
+  "validacao": "GroupKFold(5) por sujeito; métricas globais sobre previsões fora-da-dobra",
+  "semente": 42,
+  "features": [
+    "pot_rel_delta",
+    "pot_rel_teta",
+    "pot_rel_alfa",
+    "pot_rel_sigma",
+    "pot_rel_beta",
+    "log_pot_total",
+    "razao_teta_delta",
+    "razao_alfa_teta",
+    "razao_beta_delta",
+    "freq_mediana",
+    "freq_borda95",
+    "media",
+    "desvio",
+    "assimetria",
+    "curtose",
+    "pico_a_pico",
+    "hjorth_mobilidade",
+    "hjorth_complexidade",
+    "cruzamentos_zero"
+  ],
+  "versoes": {
+    "python": "3.13.5",
+    "mne": "1.13.2",
+    "sklearn": "1.9.1",
+    "numpy": "2.5.4",
+    "pandas": "3.1.1"
+  },
+  "tempo_execucao_s": 66.1,
+  "resultados": [
+    {
+      "modelo": "RF_baseline",
+      "n_features": 19,
+      "acuracia": 0.782730990143475,
+      "f1_macro": 0.6926709092925936,
+      "kappa": 0.7026456786579383,
+      "f1_por_classe": {
+        "W": 0.8046701692936369,
+        "N1": 0.24741379310344827,
+        "N2": 0.8627620115586992,
+        "N3": 0.8595098979680823,
+        "REM": 0.6889986745391011
+      },
+      "por_fold_media_dp": {
+        "acuracia": [
+          0.782812568874694,
+          0.04181436056446348
+        ],
+        "f1_macro": [
+          0.6900870347640946,
+          0.04515661812711767
+        ],
+        "kappa": [
+          0.7016890109209456,
+          0.05676208047373867
+        ]
+      },
+      "folds": [
+        {
+          "fold": 0,
+          "sujeitos_teste": [
+            13,
+            14,
+            16,
+            19
+          ],
+          "n_epocas_teste": 7940,
+          "acuracia": 0.8070528967254408,
+          "f1_macro": 0.7036090144928956,
+          "kappa": 0.7274953867853158
+        },
+        {
+          "fold": 1,
+          "sujeitos_teste": [
+            5,
+            8,
+            11,
+            17
+          ],
+          "n_epocas_teste": 8611,
+          "acuracia": 0.7461386598536756,
+          "f1_macro": 0.6369010003040385,
+          "kappa": 0.6589929952032397
+        },
+        {
+          "fold": 2,
+          "sujeitos_teste": [
+            0,
+            6,
+            10,
+            15
+          ],
+          "n_epocas_teste": 8737,
+          "acuracia": 0.8517797871122811,
+          "f1_macro": 0.7697658525762406,
+          "kappa": 0.7981606426440735
+        },
+        {
+          "fold": 3,
+          "sujeitos_teste": [
+            3,
+            4,
+            9,
+            12
+          ],
+          "n_epocas_teste": 8563,
+          "acuracia": 0.7394604694616372,
+          "f1_macro": 0.6659144421924875,
+          "kappa": 0.6379467346151431
+        },
+        {
+          "fold": 4,
+          "sujeitos_teste": [
+            1,
+            2,
+            7,
+            18
+          ],
+          "n_epocas_teste": 8456,
+          "acuracia": 0.7696310312204352,
+          "f1_macro": 0.6742448642548112,
+          "kappa": 0.6858492953569559
+        }
+      ]
+    },
+    {
+      "modelo": "RF_contexto_pm2",
+      "n_features": 95,
+      "acuracia": 0.8151842484695204,
+      "f1_macro": 0.7273857571728362,
+      "kappa": 0.7457393104606518,
+      "f1_por_classe": {
+        "W": 0.8533349270858236,
+        "N1": 0.28474422815753736,
+        "N2": 0.8748338940880432,
+        "N3": 0.8732787170995294,
+        "REM": 0.7507370194332471
+      },
+      "por_fold_media_dp": {
+        "acuracia": [
+          0.8152150267176325,
+          0.042998315349724384
+        ],
+        "f1_macro": [
+          0.7264116137143961,
+          0.05154103974550147
+        ],
+        "kappa": [
+          0.7447419635465086,
+          0.05863082431431162
+        ]
+      },
+      "folds": [
+        {
+          "fold": 0,
+          "sujeitos_teste": [
+            13,
+            14,
+            16,
+            19
+          ],
+          "n_epocas_teste": 7940,
+          "acuracia": 0.8367758186397984,
+          "f1_macro": 0.7509875396254457,
+          "kappa": 0.7686945514878415
+        },
+        {
+          "fold": 1,
+          "sujeitos_teste": [
+            5,
+            8,
+            11,
+            17
+          ],
+          "n_epocas_teste": 8611,
+          "acuracia": 0.7744745093485077,
+          "f1_macro": 0.6651328210750577,
+          "kappa": 0.6975853630303135
+        },
+        {
+          "fold": 2,
+          "sujeitos_teste": [
+            0,
+            6,
+            10,
+            15
+          ],
+          "n_epocas_teste": 8737,
+          "acuracia": 0.8880622639349891,
+          "f1_macro": 0.8137978698566688,
+          "kappa": 0.8464664744188323
+        },
+        {
+          "fold": 3,
+          "sujeitos_teste": [
+            3,
+            4,
+            9,
+            12
+          ],
+          "n_epocas_teste": 8563,
+          "acuracia": 0.7747284830082914,
+          "f1_macro": 0.6999370940631345,
+          "kappa": 0.6835752550890175
+        },
+        {
+          "fold": 4,
+          "sujeitos_teste": [
+            1,
+            2,
+            7,
+            18
+          ],
+          "n_epocas_teste": 8456,
+          "acuracia": 0.8020340586565752,
+          "f1_macro": 0.7022027439516739,
+          "kappa": 0.727388173706538
+        }
+      ]
+    }
+  ]
+}

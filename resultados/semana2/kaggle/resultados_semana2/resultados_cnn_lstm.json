@@ -1,0 +1,404 @@
+{
+  "modelo_rodado": "ambas",
+  "n_folds": 5,
+  "oficial_5_dobras": true,
+  "seq_len": 15,
+  "semente": 42,
+  "dispositivo": "cuda",
+  "n_sujeitos": 20,
+  "n_epocas": 42307,
+  "folds_teste": {
+    "0": [
+      13,
+      14,
+      16,
+      19
+    ],
+    "1": [
+      5,
+      8,
+      11,
+      17
+    ],
+    "2": [
+      0,
+      6,
+      10,
+      15
+    ],
+    "3": [
+      3,
+      4,
+      9,
+      12
+    ],
+    "4": [
+      1,
+      2,
+      7,
+      18
+    ]
+  },
+  "validacao": "2 sujeitos de treino (maiores IDs) para early stopping; teste = dobras da Semana 1",
+  "cnn": "Conv1d 64/k50/s6 + pool8 + Conv 128/k8 + pool4 + Conv 128/k8 + FC 128; perda ponderada; AMP",
+  "lstm": "BiLSTM 2 camadas, hidden 128, sobre embeddings 128 da CNN congelada; janela 15; média dos logits",
+  "tempos_s": {
+    "cnn": [
+      93.95325779914856,
+      56.18775177001953,
+      27.498166799545288,
+      70.24061512947083,
+      48.00750374794006
+    ],
+    "lstm": [
+      62.84329414367676,
+      28.643015146255493,
+      31.924940824508667,
+      32.46739220619202,
+      39.73729920387268
+    ],
+    "total": 511.1583323478699
+  },
+  "resultados": [
+    {
+      "acuracia": 0.7333538185170303,
+      "f1_macro": 0.6882638107487292,
+      "kappa": 0.6519284826485077,
+      "f1_por_classe": {
+        "W": 0.823609411124711,
+        "N1": 0.322048425112492,
+        "N2": 0.8098935864250791,
+        "N3": 0.8052181736392263,
+        "REM": 0.6805494574421376
+      },
+      "modelo": "CNN_epoca",
+      "n_epocas_avaliadas": 42307
+    },
+    {
+      "acuracia": 0.8083768643486894,
+      "f1_macro": 0.7648271869927418,
+      "kappa": 0.7440311814508,
+      "f1_por_classe": {
+        "W": 0.8820637251771918,
+        "N1": 0.4373199749530369,
+        "N2": 0.8440087276205278,
+        "N3": 0.8265706806282722,
+        "REM": 0.8341728265846798
+      },
+      "modelo": "LSTM_seq_cnn",
+      "n_epocas_avaliadas": 42307
+    }
+  ],
+  "por_dobra": {
+    "CNN_epoca": [
+      {
+        "fold": 0,
+        "sujeitos_teste": [
+          13,
+          14,
+          16,
+          19
+        ],
+        "sujeitos_validacao": [
+          17,
+          18
+        ],
+        "n_epocas_teste": 7940,
+        "tempo_treino_s": 93.95325779914856,
+        "epocas_treinadas": 25,
+        "melhor_f1_val": 0.6065771187045621,
+        "acuracia": 0.7945843828715365,
+        "f1_macro": 0.7363060750012946,
+        "kappa": 0.7231005458730411,
+        "f1_por_classe": {
+          "W": 0.8285163776493256,
+          "N1": 0.320862396956246,
+          "N2": 0.8798651547655532,
+          "N3": 0.8742331288343558,
+          "REM": 0.778053316800992
+        }
+      },
+      {
+        "fold": 1,
+        "sujeitos_teste": [
+          5,
+          8,
+          11,
+          17
+        ],
+        "sujeitos_validacao": [
+          18,
+          19
+        ],
+        "n_epocas_teste": 8611,
+        "tempo_treino_s": 56.18775177001953,
+        "epocas_treinadas": 16,
+        "melhor_f1_val": 0.7070855868567951,
+        "acuracia": 0.6727441644408315,
+        "f1_macro": 0.6242114622561145,
+        "kappa": 0.5851797824522852,
+        "f1_por_classe": {
+          "W": 0.7180124223602484,
+          "N1": 0.2210242587601078,
+          "N2": 0.7232418680719608,
+          "N3": 0.8023450586264657,
+          "REM": 0.6564337034617896
+        }
+      },
+      {
+        "fold": 2,
+        "sujeitos_teste": [
+          0,
+          6,
+          10,
+          15
+        ],
+        "sujeitos_validacao": [
+          18,
+          19
+        ],
+        "n_epocas_teste": 8737,
+        "tempo_treino_s": 27.498166799545288,
+        "epocas_treinadas": 8,
+        "melhor_f1_val": 0.6539130362801194,
+        "acuracia": 0.7651367746366029,
+        "f1_macro": 0.6927984669420688,
+        "kappa": 0.6934790330231563,
+        "f1_por_classe": {
+          "W": 0.844559585492228,
+          "N1": 0.250384024577573,
+          "N2": 0.82312591866732,
+          "N3": 0.78806798473812,
+          "REM": 0.757854821235103
+        }
+      },
+      {
+        "fold": 3,
+        "sujeitos_teste": [
+          3,
+          4,
+          9,
+          12
+        ],
+        "sujeitos_validacao": [
+          18,
+          19
+        ],
+        "n_epocas_teste": 8563,
+        "tempo_treino_s": 70.24061512947083,
+        "epocas_treinadas": 20,
+        "melhor_f1_val": 0.7247766739768761,
+        "acuracia": 0.6813032815602008,
+        "f1_macro": 0.6531357240364393,
+        "kappa": 0.5791479735547383,
+        "f1_por_classe": {
+          "W": 0.8286252354048964,
+          "N1": 0.32459248759744863,
+          "N2": 0.8189455388180765,
+          "N3": 0.8,
+          "REM": 0.49351535836177474
+        }
+      },
+      {
+        "fold": 4,
+        "sujeitos_teste": [
+          1,
+          2,
+          7,
+          18
+        ],
+        "sujeitos_validacao": [
+          17,
+          19
+        ],
+        "n_epocas_teste": 8456,
+        "tempo_treino_s": 48.00750374794006,
+        "epocas_treinadas": 14,
+        "melhor_f1_val": 0.6057508772425158,
+        "acuracia": 0.7574503311258278,
+        "f1_macro": 0.7299552294937923,
+        "kappa": 0.6833185838138689,
+        "f1_por_classe": {
+          "W": 0.9109341057204924,
+          "N1": 0.4769403824521935,
+          "N2": 0.7901234567901234,
+          "N3": 0.7840103159252095,
+          "REM": 0.687767886580943
+        }
+      }
+    ],
+    "LSTM_seq_cnn": [
+      {
+        "fold": 0,
+        "sujeitos_teste": [
+          13,
+          14,
+          16,
+          19
+        ],
+        "sujeitos_validacao": [
+          17,
+          18
+        ],
+        "n_epocas_teste": 7940,
+        "n_epocas_cobertas": 7940,
+        "tempo_treino_s": 62.84329414367676,
+        "epocas_treinadas": 15,
+        "melhor_f1_val": 0.70542152736414,
+        "acuracia": 0.8546599496221663,
+        "f1_macro": 0.7817893942024737,
+        "kappa": 0.7932022352076875,
+        "f1_por_classe": {
+          "W": 0.9002123142250531,
+          "N1": 0.40816326530612246,
+          "N2": 0.886266977637536,
+          "N3": 0.8568075117370892,
+          "REM": 0.8574969021065675
+        }
+      },
+      {
+        "fold": 1,
+        "sujeitos_teste": [
+          5,
+          8,
+          11,
+          17
+        ],
+        "sujeitos_validacao": [
+          18,
+          19
+        ],
+        "n_epocas_teste": 8611,
+        "n_epocas_cobertas": 8611,
+        "tempo_treino_s": 28.643015146255493,
+        "epocas_treinadas": 7,
+        "melhor_f1_val": 0.7722182100693071,
+        "acuracia": 0.7432353965857624,
+        "f1_macro": 0.6947185135931414,
+        "kappa": 0.6703360025798362,
+        "f1_por_classe": {
+          "W": 0.7982708933717579,
+          "N1": 0.2912621359223301,
+          "N2": 0.7649737302977233,
+          "N3": 0.825970945745627,
+          "REM": 0.7931148626282688
+        }
+      },
+      {
+        "fold": 2,
+        "sujeitos_teste": [
+          0,
+          6,
+          10,
+          15
+        ],
+        "sujeitos_validacao": [
+          18,
+          19
+        ],
+        "n_epocas_teste": 8737,
+        "n_epocas_cobertas": 8737,
+        "tempo_treino_s": 31.924940824508667,
+        "epocas_treinadas": 8,
+        "melhor_f1_val": 0.7710519984271498,
+        "acuracia": 0.8597916905116173,
+        "f1_macro": 0.8225854456054901,
+        "kappa": 0.8149355424635205,
+        "f1_por_classe": {
+          "W": 0.9466597617814604,
+          "N1": 0.5613540197461213,
+          "N2": 0.8577242134919393,
+          "N3": 0.8251488095238095,
+          "REM": 0.9220404234841193
+        }
+      },
+      {
+        "fold": 3,
+        "sujeitos_teste": [
+          3,
+          4,
+          9,
+          12
+        ],
+        "sujeitos_validacao": [
+          18,
+          19
+        ],
+        "n_epocas_teste": 8563,
+        "n_epocas_cobertas": 8563,
+        "tempo_treino_s": 32.46739220619202,
+        "epocas_treinadas": 8,
+        "melhor_f1_val": 0.800286657872695,
+        "acuracia": 0.7679551559033049,
+        "f1_macro": 0.7362998741832119,
+        "kappa": 0.6840668949226343,
+        "f1_por_classe": {
+          "W": 0.8391070053887606,
+          "N1": 0.4161849710982659,
+          "N2": 0.8518518518518519,
+          "N3": 0.8107752956636005,
+          "REM": 0.7635802469135803
+        }
+      },
+      {
+        "fold": 4,
+        "sujeitos_teste": [
+          1,
+          2,
+          7,
+          18
+        ],
+        "sujeitos_validacao": [
+          17,
+          19
+        ],
+        "n_epocas_teste": 8456,
+        "n_epocas_cobertas": 8456,
+        "tempo_treino_s": 39.73729920387268,
+        "epocas_treinadas": 10,
+        "melhor_f1_val": 0.716423121984866,
+        "acuracia": 0.8190633869441817,
+        "f1_macro": 0.7874208162890703,
+        "kappa": 0.7584160604822536,
+        "f1_por_classe": {
+          "W": 0.917039586919105,
+          "N1": 0.5216346153846154,
+          "N2": 0.8437174721189591,
+          "N3": 0.8192032686414709,
+          "REM": 0.835509138381201
+        }
+      }
+    ]
+  },
+  "n_parametros": {
+    "cnn": 299845,
+    "lstm_somente": 660741,
+    "cnn_mais_lstm": 960586
+  },
+  "ambiente": {
+    "plataforma": "Kaggle Notebooks",
+    "python": "3.13.16",
+    "pytorch": "2.11.0+cu130",
+    "cuda_pytorch": "13.0",
+    "cudnn": 92700,
+    "cuda_disponivel": true,
+    "gpu": "Tesla T4",
+    "n_gpus": 2,
+    "nvidia_smi": "Tesla T4, 15360 MiB, 580.178.04\nTesla T4, 15360 MiB, 580.178.04",
+    "numpy": "2.1.3",
+    "sklearn": "1.6.1",
+    "pandas": "2.3.3",
+    "fonte_dados": "Dataset privado do Kaggle (/kaggle/input/datasets/magnomatth/tcc-ufma-sleep-edf-epocas/epocas_brutas_semana2.npz)",
+    "n_epocas_carregadas": 42307
+  },
+  "hiperparametros": {
+    "max_epocas": 25,
+    "paciencia": 5,
+    "batch": 64,
+    "lr": 0.001,
+    "emb": 128,
+    "seq_len": 15,
+    "otimizador": "Adam",
+    "amp": true
+  }
+}

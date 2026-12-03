@@ -1,0 +1,16 @@
+{
+  "id": "magnomatth/tcc-ufma-semana2-cnn-lstm",
+  "title": "TCC UFMA Semana2 CNN LSTM",
+  "code_file": "semana2_cnn_lstm_kaggle.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "machine_shape": "NvidiaTeslaT4",
+  "dataset_sources": ["magnomatth/tcc-ufma-sleep-edf-epocas"],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "model_sources": []
+}

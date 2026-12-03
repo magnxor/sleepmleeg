@@ -1,0 +1,27 @@
+# ambientes
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# dados e artefatos pesados (baixe os dados pelos scripts)
+dados/
+dados78/
+kaggle_dataset/
+kaggle_dataset78/
+*.edf
+*.npz
+*.pt
+*.pth
+*.ckpt
+ckpts/
+*.csv.gz
+# credenciais (nunca versionar)
+.env
+kaggle.json
+*.key
+*.pem
+.kaggle/
+# saídas geradas que não são o resumo versionado
+*.log
+.DS_Store

@@ -1,0 +1,7 @@
+modelo,familia,n_features,acuracia,f1_macro,kappa,f1_W,f1_N1,f1_N2,f1_N3,f1_REM,fonte,tempo_s
+RF_baseline,Random Forest,19,0.7827,0.6927,0.7026,0.8047,0.2474,0.8628,0.8595,0.6890,"resultados/semana1 (pipeline_semana1.py, seed 42)",
+RF_contexto_pm2,Random Forest,95,0.8152,0.7274,0.7457,0.8533,0.2847,0.8748,0.8733,0.7507,"resultados/semana1 (pipeline_semana1.py, seed 42)",
+SVM_linear_baseline,SVM linear,19,0.7564,0.6716,0.6703,0.7679,0.2529,0.8482,0.8276,0.6615,"resultados/semana2 (pipeline_semana2_svm.py, seed 42)",3.0000
+SVM_RBF_baseline,SVM RBF,19,0.7511,0.6945,0.6703,0.7823,0.3241,0.8435,0.8439,0.6787,"resultados/semana2 (pipeline_semana2_svm.py, seed 42)",89.0000
+SVM_linear_contexto_pm2,SVM linear,95,0.7964,0.7293,0.7245,0.8213,0.3819,0.8653,0.8428,0.7351,"resultados/semana2 (pipeline_semana2_svm.py, seed 42)",30.0000
+SVM_RBF_contexto_pm2,SVM RBF,95,0.7904,0.7405,0.7210,0.8357,0.4108,0.8538,0.8576,0.7446,"resultados/semana2 (pipeline_semana2_svm.py, seed 42)",165.5000

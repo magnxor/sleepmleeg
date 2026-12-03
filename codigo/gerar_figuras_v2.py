@@ -7,6 +7,19 @@ import matplotlib; matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from matplotlib.patches import FancyBboxPatch, Circle
 from scipy.signal import welch
+from matplotlib.ticker import ScalarFormatter
+class Virgula(ScalarFormatter):
+    """Rótulos dos eixos com vírgula decimal (padrão brasileiro)."""
+    def __call__(self, x, pos=None):
+        s = super().__call__(x, pos)
+        if re.fullmatch(r"[-−]?\d{4,}", s):  # separador de milhar
+            s = f"{int(s.replace('−', '-')):,}".replace(",", ".").replace("-", "−")
+            return s
+        return s.replace(".", ",")
+def virgula(fig):
+    for ax in fig.axes:
+        for eixo in (ax.xaxis, ax.yaxis):
+            if type(eixo.get_major_formatter()) is ScalarFormatter: eixo.set_major_formatter(Virgula())
 R = Path(__file__).resolve().parent.parent
 RES = R / "resultados"; K = RES / "semana2/kaggle/resultados_semana2"; EST = RES / "estatistica"
 OUT = R / "figuras"; OUT.mkdir(exist_ok=True)
@@ -14,7 +27,7 @@ CL = ["W", "N1", "N2", "N3", "REM"]
 plt.rcParams.update({"font.family": "DejaVu Sans", "font.size": 10, "axes.spines.top": False, "axes.spines.right": False,
                      "savefig.dpi": 200, "savefig.bbox": "tight"})
 COR = {"W": "#e69f00", "N1": "#56b4e9", "N2": "#009e73", "N3": "#0072b2", "REM": "#cc79a7"}
-def salva(fig, nome): fig.savefig(OUT / nome); plt.close(fig); print("ok", nome)
+def salva(fig, nome): virgula(fig); fig.savefig(OUT / nome); plt.close(fig); print("ok", nome)
 
 def caixa(ax, x, y, w, h, txt, cor="#eaf2fb", fs=9):
     ax.add_patch(FancyBboxPatch((x - w/2, y - h/2), w, h, boxstyle="round,pad=0.02", fc=cor, ec="#333", lw=1))
@@ -49,9 +62,9 @@ ax.add_patch(Circle((0, 0), 1, fill=False, lw=1.5)); ax.plot([-.1, 0, .1], [.99,
 ax.plot([-1, -1.06, -1.06, -1], [.15, .1, -.1, -.15], "k", lw=1.2); ax.plot([1, 1.06, 1.06, 1], [.15, .1, -.1, -.15], "k", lw=1.2)
 for n, (x, y) in pos.items():
     d = n in ("Fpz", "Cz")
-    ax.add_patch(Circle((x, y), .085, fc="#0072b2" if d else "white", ec="k", lw=1))
-    ax.text(x, y, n, ha="center", va="center", fontsize=7, color="white" if d else "k", fontweight="bold" if d else None)
-ax.plot([0, 0], [.815, .085], color="#0072b2", lw=2.5, ls="--")
+    ax.add_patch(Circle((x, y), .085, fc="#0072b2" if d else "white", ec="k", lw=1, zorder=3))
+    ax.text(x, y, n, ha="center", va="center", fontsize=7, color="white" if d else "k", fontweight="bold" if d else None, zorder=4)
+ax.plot([0, 0], [.815, .085], color="#0072b2", lw=2.5, ls="--", zorder=1)
 ax.text(.12, .25, "derivação\nFpz-Cz", color="#0072b2", fontsize=8)
 ax.text(0, 1.2, "nasion (frente)", ha="center", fontsize=8); ax.text(0, -1.12, "inion (nuca)", ha="center", fontsize=8)
 ax.set_xlim(-1.25, 1.25); ax.set_ylim(-1.25, 1.3)
@@ -82,12 +95,12 @@ del X
 # 5 distribuição de classes
 dc = pd.read_csv(RES / "semana1/distribuicao_classes.csv").set_index("rotulo").loc[CL]
 fig, ax = plt.subplots(figsize=(6, 3.4)); b = ax.bar(CL, dc.n_epocas, color=[COR[c] for c in CL])
-for r, (n, pc) in zip(b, zip(dc.n_epocas, dc.percentual)): ax.text(r.get_x() + r.get_width()/2, n + 200, f"{n:,}".replace(",", ".") + f"\n({str(pc).replace('.', ',')}%)", ha="center", fontsize=8)
+for r, (n, pc) in zip(b, zip(dc.n_epocas, dc.percentual)): ax.text(r.get_x() + r.get_width()/2, n + 200, f"{n:,}".replace(",", ".") + f"\n({str(pc).replace('.', ',')} %)", ha="center", fontsize=8)
 ax.set_ylabel("número de épocas"); ax.set_ylim(0, 21000); salva(fig, "f05_distribuicao_classes.png")
 # 6 boxplots de características
 F = pd.read_csv(R / "dados/features_semana1.csv.gz")
 sel = [("pot_rel_delta", "potência relativa delta"), ("pot_rel_alfa", "potência relativa alfa"), ("pot_rel_sigma", "potência relativa sigma"),
-       ("pot_rel_beta", "potência relativa beta"), ("freq_borda95", "frequência de borda 95% (Hz)"), ("hjorth_mobilidade", "mobilidade de Hjorth")]
+       ("pot_rel_beta", "potência relativa beta"), ("freq_borda95", "frequência de borda 95 % (Hz)"), ("hjorth_mobilidade", "mobilidade de Hjorth")]
 fig, axs = plt.subplots(2, 3, figsize=(8, 5.2))
 for ax, (c, nm) in zip(axs.ravel(), sel):
     bp = ax.boxplot([F.loc[F.rotulo == k, c] for k in CL], showfliers=False, patch_artist=True, widths=.6)
@@ -104,7 +117,7 @@ bl = [("Entrada: época de 30 s (1 × 3.000), escore z", "#fdf1dc"),
       ("Achatar (768) → Linear 128 + ReLU + Dropout\n= vetor de 128 dimensões por época", "#eaf2fb"),
       ("CNN sozinha: Linear 128→5 (W, N1, N2, N3, REM)", "#e3f4e8"),
       ("CNN+LSTM: sequência de 15 vetores (CNN congelada)\nBiLSTM 2 camadas, 128 por sentido, dropout 0,5", "#f6e3ef"),
-      ("Linear 256→5 em cada posição; logits somados\nsobre todas as janelas que contêm a época → argmax", "#e3f4e8")]
+      ("Linear 256→5 em cada posição; média dos logits\nsobre todas as janelas que contêm a época → argmax", "#e3f4e8")]
 ys = np.linspace(13.2, 1.0, len(bl))
 for (txt, c), yy in zip(bl, ys): caixa(ax, 5, yy, 8.6, 1.15, txt, c)
 for a, b_ in zip(ys[:-1], ys[1:]):
@@ -140,7 +153,7 @@ def mc_plot(nomes, arq):
         c = pd.read_csv(MC[n], index_col=0).to_numpy(); pr = c / c.sum(1, keepdims=True)
         ax.imshow(pr, cmap="Blues", vmin=0, vmax=1)
         for i in range(5):
-            for j in range(5): ax.text(j, i, f"{c[i, j]}\n{pr[i, j]*100:.0f}%".replace(".", ","), ha="center", va="center", fontsize=7, color="white" if pr[i, j] > .55 else "k")
+            for j in range(5): ax.text(j, i, f"{c[i, j]}\n{pr[i, j]*100:.0f} %".replace(".", ","), ha="center", va="center", fontsize=7, color="white" if pr[i, j] > .55 else "k")
         ax.set_xticks(range(5), CL); ax.set_yticks(range(5), CL); ax.set_xlabel("previsto"); ax.set_ylabel("real"); ax.set_title(n)
     fig.tight_layout(); salva(fig, arq)
 mc_plot(["RF + contexto ±2", "SVM RBF + contexto ±2"], "f10_matrizes_classicos.png")
@@ -157,7 +170,7 @@ ax.set_xticks(range(5), CL); ax.set_ylabel("F1 no conjunto de teste"); ax.set_yl
 salva(fig, "f12_f1_por_classe.png")
 # 13 boxplot por dobra
 fr = pd.read_csv(RES / "semana2/metricas_por_dobra_RF_SVM.csv"); fl = pd.read_csv(K / "metricas_por_dobra_cnn_lstm.csv")
-mp = {"RF_baseline": "RF\nbaseline", "RF_contexto_pm2": "RF\n+ctx", "SVM_RBF_baseline": "SVM RBF\nbaseline", "SVM_RBF_contexto_pm2": "SVM RBF\n+ctx", "CNN_epoca": "CNN", "LSTM_seq_cnn": "CNN+\nLSTM"}
+mp = {"RF_baseline": "RF\nbaseline", "RF_contexto_pm2": "RF\n+ contexto", "SVM_RBF_baseline": "SVM RBF\nbaseline", "SVM_RBF_contexto_pm2": "SVM RBF\n+ contexto", "CNN_epoca": "CNN", "LSTM_seq_cnn": "CNN+\nLSTM"}
 D = pd.concat([fr[fr.modelo.isin(mp)][["modelo", "fold", "f1_macro", "kappa"]], fl[["modelo", "fold", "f1_macro", "kappa"]]])
 fig, axs = plt.subplots(1, 2, figsize=(8.4, 3.8))
 for ax, m, nm in ((axs[0], "f1_macro", "F1-macro"), (axs[1], "kappa", "kappa de Cohen")):
@@ -173,7 +186,7 @@ def serie(npz, campo, rg):
     m = npz["registro"].astype(str) == rg; o = np.argsort(npz["idx_epoca"][m]); return np.array([nv[c] for c in npz[campo][m].astype(str)[o]])
 rg = "SC4001E"; yt, yr, yl = serie(nn_, "y", rg), serie(rf, "pred", rg), serie(nn_, "lstm", rg)
 fig, axs = plt.subplots(3, 1, figsize=(8, 5.6), sharex=True); th = np.arange(len(yt)) * 30 / 3600
-for ax, s, tt in zip(axs, (yt, yr, yl), ("hipnograma real (especialista)", f"RF + contexto ±2 (acerto {np.mean(yr == yt)*100:.1f}%)".replace(".", ","), f"CNN+LSTM (acerto {np.mean(yl == yt)*100:.1f}%)".replace(".", ","))):
+for ax, s, tt in zip(axs, (yt, yr, yl), ("hipnograma real (especialista)", f"RF + contexto ±2 (acerto {np.mean(yr == yt)*100:.1f} %)".replace(".", ","), f"CNN+LSTM (acerto {np.mean(yl == yt)*100:.1f} %)".replace(".", ","))):
     ax.step(th, s, where="post", lw=.8, color="k"); ax.set_yticks(range(5), ["N3", "N2", "N1", "REM", "W"]); ax.set_title(tt, fontsize=9, loc="left")
 axs[-1].set_xlabel("horas desde o início do trecho analisado"); fig.tight_layout(); salva(fig, "f14_hipnograma_SC4001E.png")
 # 15 bootstrap

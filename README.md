@@ -1,4 +1,6 @@
-# Classificação de estágios do sono com EEG: Random Forest, SVM, CNN e CNN+LSTM
+# sleepmleeg: classificação de estágios do sono com EEG (Random Forest, SVM, CNN e CNN+LSTM)
+
+Repositório: https://github.com/magnxor/sleepmleeg
 
 Código do Trabalho de Conclusão de Curso **"Aplicação de métodos de aprendizado de máquina na classificação de estados de sono usando sinais de EEG"**, de Mattheus Magno Santos Cunha (Engenharia Elétrica, Universidade Federal do Maranhão), sob orientação do Prof. Dr. Allan Kardec Duailibe Barros Filho.
 
@@ -32,7 +34,7 @@ Os scripts calculam a raiz do projeto como a pasta acima de `codigo/`, e criam `
 3. `codigo/pipeline_semana2_svm.py` roda os SVMs linear e RBF nas mesmas dobras. `codigo/metricas_por_dobra_classicos.py` gera as métricas por dobra.
 4. `codigo/preparar_sinal_bruto.py` extrai o sinal bruto (3.000 amostras por época) e gera `dados/epocas_brutas_semana2.npz`.
 5. **Kaggle:** envie o `.npz` como dataset privado e rode `codigo/kaggle_kernel/semana2_cnn_lstm_kaggle.ipynb` (gerado por `gerar_notebook_kaggle.py`) com GPU T4. Os resultados da CNN e da CNN+LSTM ficam em `resultados/semana2/kaggle/`.
-6. `codigo/tabela_4_modelos.py` junta a tabela comparativa. `codigo/predicoes_rf_contexto.py` e `codigo/predicoes_redes_cpu.py` regeneram as previsões época a época (as redes, a partir dos pesos salvos).
+6. `codigo/tabela_4_modelos.py` junta a tabela comparativa. `codigo/predicoes_rf_contexto.py` e `codigo/predicoes_redes_cpu.py` regeneram as previsões época a época (as redes, a partir dos pesos salvos, que não estão neste repositório; o arquivo `resultados/estatistica/predicoes_redes_cpu.npz` já traz o resultado).
 7. `codigo/teste_estatistico.py` faz Wilcoxon, t pareado e bootstrap por sujeito (10.000 reamostragens).
 8. `codigo/gerar_figuras_v2.py` gera as figuras 1 a 16 em `figuras/`.
 
@@ -69,6 +71,8 @@ Tabelas copiadas dos arquivos `resultados/semana2/kaggle/tabela_comparativa_4_mo
 | RF + contexto ±2 | 0,7749 | 0,6903 | 0,6849 | 0,3075 |
 | SVM RBF (sem contexto) | 0,6950 | 0,6505 | 0,5984 | 0,3574 |
 | SVM RBF + contexto ±2 | 0,7499 | 0,7052 | 0,6679 | 0,4270 |
+| SVM linear (sem contexto) | 0,7045 | 0,6170 | 0,5939 | 0,2306 |
+| SVM linear + contexto ±2 | 0,7475 | 0,6714 | 0,6539 | 0,3215 |
 | CNN (semente 42) | 0,7072 | 0,6652 | 0,6187 | 0,4163 |
 | CNN+LSTM (semente 42) | 0,7945 | 0,7522 | 0,7258 | 0,5162 |
 
@@ -76,11 +80,18 @@ Com três sementes (42, 43 e 44), a CNN+LSTM na Sleep-EDF-78 teve acurácia de 0
 
 Em ambas as bases, a CNN+LSTM teve o melhor F1-macro e o melhor F1 do N1. O Random Forest com contexto ficou próximo em acurácia e continuou melhor em N2 e N3. Detalhes, limitações e a discussão estão na monografia.
 
+## Previsões incluídas e como reproduzir a estatística
+
+As previsões fora da dobra estão versionadas em `resultados/`:
+`resultados/sleepedf78/classicos/pred_*.npz` (modelos clássicos, 195.462 épocas), `resultados/sleepedf78/kaggle/seed*/**/predicoes_oof.npz` (CNN e CNN+LSTM, sementes 42, 43 e 44) e `resultados/estatistica/*.npz` (Sleep-EDF-20). Com elas, `python codigo/estat78.py` e `python codigo/estat78_sujeitos.py` rodam sem retreinar. `estat78.py` também lê `kaggle_dataset78/folds78.json` (versionado; é o arquivo gerado por `prep78.py`, com as dobras fixas por sujeito). Os pesos das redes e os dados da Sleep-EDF não estão aqui.
+
 ## Estrutura
 
 ```
 codigo/        scripts, notebooks e kernels do Kaggle
-resultados/    tabelas, métricas e estatística (arquivos pequenos; sem previsões, pesos ou dados)
+resultados/    tabelas, métricas, estatística e as previsões época a época em .npz (cerca de 26 MB no total)
+               necessárias para rodar estat78.py, estat78_sujeitos.py e teste_estatistico.py sem retreinar
+               (não há pesos de rede, checkpoints nem dados brutos)
 figuras/       figuras da monografia geradas pelos scripts
 ```
 

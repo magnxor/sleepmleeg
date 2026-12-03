@@ -10,7 +10,7 @@ dados78/
 kaggle_dataset/
 kaggle_dataset78/
 *.edf
-*.npz
+# *.npz (previsões pequenas são versionadas em resultados/)
 *.pt
 *.pth
 *.ckpt

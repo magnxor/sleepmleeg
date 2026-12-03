@@ -1,9 +1,23 @@
 #!/usr/bin/env python3
 """Figura 17 da monografia v3: F1 por classe nas duas bases e diferença por sujeito na Sleep-EDF-78 (dados reais)."""
+import re
 from pathlib import Path
 import numpy as np, pandas as pd
 import matplotlib; matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+from matplotlib.ticker import ScalarFormatter
+class Virgula(ScalarFormatter):
+    """Rótulos dos eixos com vírgula decimal (padrão brasileiro)."""
+    def __call__(self, x, pos=None):
+        s = super().__call__(x, pos)
+        if re.fullmatch(r"[-−]?\d{4,}", s):  # separador de milhar
+            s = f"{int(s.replace('−', '-')):,}".replace(",", ".").replace("-", "−")
+            return s
+        return s.replace(".", ",")
+def virgula(fig):
+    for ax in fig.axes:
+        for eixo in (ax.xaxis, ax.yaxis):
+            if type(eixo.get_major_formatter()) is ScalarFormatter: eixo.set_major_formatter(Virgula())
 R = Path(__file__).resolve().parent.parent
 RES = R / "resultados"; S78 = RES / "sleepedf78"
 OUT = R / "figuras"; OUT.mkdir(exist_ok=True)
@@ -33,4 +47,4 @@ for ax, m, nm, let in ((axs[1], "f1_macro", "F1-macro", "b"), (axs[2], "f1_N1", 
     ax.set_ylabel(f"diferença no {nm}\n(CNN+LSTM − RF + contexto ±2)", fontsize=8.5)
     ax.set_title(f"({let}) CNN+LSTM maior em {n} de 78 sujeitos", fontsize=9, loc="left")
     print(m, "positivos:", n, "mediana:", round(float(np.median(d)), 4))
-fig.tight_layout(); fig.savefig(OUT / "f17_sleepedf78_classes_e_sujeitos.png"); print("ok")
+fig.tight_layout(); virgula(fig); fig.savefig(OUT / "f17_sleepedf78_classes_e_sujeitos.png"); print("ok")

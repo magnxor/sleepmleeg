@@ -1,0 +1,17 @@
+{
+ "mne": "1.13.2",
+ "comprimento_amostras": 1101,
+ "duracao_s": 11.01,
+ "ordem": 1100,
+ "ganho_dc_db": -240.0,
+ "ganho_em_0.3Hz_db": -0.0323686691140813,
+ "ganho_em_35Hz_db": -0.020443825819807408,
+ "ganho_em_0.5Hz_db": -0.018846375492024905,
+ "ganho_em_30Hz_db": -0.006384188880185839,
+ "freq_-6dB_baixa_Hz": 0.1525,
+ "freq_-6dB_alta_Hz": 39.37,
+ "freq_-20dB_baixa_Hz": 0.06999999999999999,
+ "freq_-20dB_alta_Hz": 41.765,
+ "freq_-40dB_alta_Hz": 43.285,
+ "atenuacao_maxima_banda_rejeicao_baixa_db": null
+}

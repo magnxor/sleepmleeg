@@ -54,7 +54,16 @@ Estes scripts não retreinam os modelos. Usam os p-valores e os pesos já salvos
 
 9. `codigo/holm_comparacoes_multiplas.py` aplica o procedimento de Holm às famílias de 8 hipóteses já testadas (4 métricas × 2 comparações). A saída é `resultados/v35/holm.json`.
 10. `codigo/avaliacao_janela_central.py` reavalia a CNN+BiLSTM na Sleep-EDF-20 com os mesmos pesos, dobras e semente 42, usando só a previsão central de cada janela de 15 épocas (sem agregar logits sobrepostos). A saída é `resultados/v35/janela_central.json` e `resultados/v35/predicoes_janela_central.npz`. Requer `dados/epocas_brutas_semana2.npz` e os checkpoints em `resultados/semana2/kaggle/` (os pesos não estão neste repositório; as previsões já estão).
-11. `codigo/verifica_delta_f.py` confere que a PSD do SciPy é unilateral e que omitir o fator Δf (0,25 Hz) só desloca o logaritmo da potência total por uma constante.
+11. `codigo/verifica_delta_f.py` confere que a PSD do SciPy é unilateral e que omitir o fator Δf (0,25 Hz) desloca o logaritmo da potência total. Como log10(0,25) = −0,60206, o valor do código fica 0,60206 acima do logaritmo da potência física.
+
+### Monografia v3.6 (lacunas, filtro FIR e métricas por sujeito)
+
+Estes scripts também não retreinam os modelos.
+
+12. `codigo/conta_lacunas.py` reconstrói a posição original das épocas a partir dos hipnogramas e conta as lacunas deixadas pelo descarte de movimento e de trechos sem pontuação. A saída é `resultados/v36/conta_lacunas.json`. Requer os registros em `dados/physionet-sleep-data/` e `mne`.
+13. `codigo/sensibilidade_lacunas.py` marca as previsões da Sleep-EDF-20 cuja janela de ±14 atravessa alguma lacuna e recalcula as métricas sem elas. A saída é `resultados/v36/sensibilidade_lacunas.json`. Requer os mesmos registros, as previsões já publicadas e `mne`.
+14. `codigo/resumo_metricas_por_sujeito.py` calcula média, desvio, mediana e quartis das métricas por sujeito. A saída é `resultados/v36/resumo_por_sujeito.json`.
+15. `codigo/especificacao_filtro.py` documenta o filtro FIR realmente usado pelo MNE (`raw.filter(0.3, 35, fir_design="firwin")`). A saída é `resultados/v36/filtro_fir.json`.
 
 ## Resultados (métricas globais, calculadas sobre todas as previsões fora da dobra)
 

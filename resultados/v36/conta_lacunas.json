@@ -1,0 +1,28 @@
+[
+ {
+  "base": "Sleep-EDF-20",
+  "registros": 39,
+  "reconstrucao_confere": 39,
+  "falhas": [],
+  "epocas": 42307,
+  "descartadas_interior": {
+   "movimento": 61,
+   "sem_pontuacao": 0
+  },
+  "trechos": 57,
+  "noites_afetadas": 17
+ },
+ {
+  "base": "Sleep-EDF-78",
+  "registros": 153,
+  "reconstrucao_confere": 153,
+  "falhas": [],
+  "epocas": 195462,
+  "descartadas_interior": {
+   "movimento": 128,
+   "sem_pontuacao": 160
+  },
+  "trechos": 140,
+  "noites_afetadas": 47
+ }
+]

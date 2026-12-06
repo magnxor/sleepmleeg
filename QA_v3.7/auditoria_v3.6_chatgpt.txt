@@ -1,0 +1,313 @@
+Auditoria da monografia — versão 3.6
+
+Magno, seguindo os critérios objetivos que estabelecemos na conversa anterior: a versão 3.6 está substancialmente melhor e já se encontra em fase de acabamento, não de reconstrução científica.
+
+Não recomendo abrir uma nova rodada de dezenas de experimentos. O trabalho já tem densidade técnica suficiente para uma monografia de Engenharia Elétrica.
+
+Entretanto, identifiquei algumas inconsistências remanescentes, inclusive numéricas, que precisam ser corrigidas antes de considerar o documento definitivamente pronto.
+
+1. Verificação das correções da versão anterior
+
+Problema identificado na v3.5	Situação na v3.6
+Equação 5 dimensionalmente incorreta	Corrigido
+Constante logarítmica da potência	Corrigido
+Contagem de parâmetros da CNN+LSTM	Corrigido
+Limitações do bootstrap	Corrigido
+Intervalos sem ajuste de multiplicidade	Corrigido
+Caráter exploratório da estatística	Corrigido
+Recorte baseado nos rótulos	Corrigido
+Sleep-EDF-78 não independente	Corrigido
+Especificações do filtro FIR	Corrigido em grande parte
+Lacunas nas sequências temporais	Análise adicional realizada
+Métricas individuais por sujeito	Adicionado
+Tratamento de classes ausentes	Documentado
+Atualização bibliográfica	Realizada
+Identificação do commit	Adicionado
+Modo de avaliação da CNN congelada	Documentado
+Superioridade sobre os SVMs	Delimitada na conclusão
+Seleção dos sujeitos de validação	Limitação reconhecida
+Tolerância do early stopping	Documentada
+
+A evolução é concreta. Particularmente importante foi a análise de sensibilidade das lacunas temporais, na página 36: o documento relata que a exclusão de 1.514 épocas potencialmente afetadas praticamente não alterou a diferença de F1-macro entre os modelos.
+
+Isso responde experimentalmente a uma preocupação que anteriormente estava apenas declarada como limitação.
+
+2. Erros comprovados que ainda precisam ser corrigidos
+
+01. Valores de F1-macro inconsistentes com a Tabela 12
+
+Página 63
+
+O texto apresenta os seguintes valores globais:
+
+Modelo	Texto da página 63	Tabela 12
+CNN+LSTM	0,752	0,7522
+Random Forest	0,688	0,6903
+SVM RBF	0,717	0,7052
+
+Os números do Random Forest e do SVM estão inconsistentes.
+
+Correção: substituir os valores por 0,752, 0,690 e 0,705, depois de conferir os arquivos originais dos experimentos.
+
+02. N1 não é a classe mais rara na Sleep-EDF-78
+
+Página 16
+
+A afirmação de que N1 é a classe mais rara não é válida para as duas amostras estudadas.
+
+Sleep-EDF-20
+
+W
+
+8.284
+
+N1
+
+2.804
+
+N2
+
+17.799
+
+N3
+
+5.703
+
+REM
+
+7.717
+
+Sleep-EDF-78
+
+W
+
+65.935
+
+N1
+
+21.521
+
+N2
+
+69.132
+
+N3
+
+13.039
+
+REM
+
+25.835
+
+Na amostra maior, N3 é menos frequente que N1.
+
+Correção: escrever que N1 costuma apresentar baixa prevalência e é a classe menos frequente na Sleep-EDF-20.
+
+03. A comparação da CNN não isola o efeito da representação
+
+Página 51
+
+O texto afirma:
+
+A comparação da CNN que isola o efeito da representação é com esses dois modelos sem contexto.
+
+Isso não é verdade experimentalmente. Além da representação, existem diferenças na arquitetura, normalização, função de perda e quantidade de sujeitos utilizados no treinamento.
+
+Substituir por:
+
+A comparação entre a CNN e os modelos clássicos sem contexto reduz a influência das diferenças temporais, embora permaneçam diferenças na representação dos sinais, nos classificadores e nas condições de treinamento.
+
+04. Afirmação incorreta sobre os hiperparâmetros do Random Forest
+
+Página 67
+
+O texto afirma que, na análise de sensibilidade, apenas a quantidade de épocas vizinhas muda.
+
+Entretanto, o Random Forest utiliza max_features="sqrt" e o SVM RBF utiliza gamma="scale".
+
+Esses parâmetros dependem da dimensionalidade da entrada.
+
+Contexto	Características	RF: características candidatas por nó	SVM: gamma aproximado
+Sem contexto	19	4	0,05263
+±2 épocas	95	9	0,01053
+±7 épocas	285	16	0,00351
+
+As configurações permanecem iguais, mas os valores efetivos mudam.
+
+Correção: esclarecer que foram mantidas as regras de parametrização, cujos valores efetivos dependem da dimensionalidade.
+
+05. A afirmação sobre os 19 sujeitos de treinamento continua inconsistente
+
+Páginas 33 e 60
+
+Na página 33, você reconhece corretamente que nem todos os estudos esclarecem se os 19 sujeitos disponíveis foram efetivamente utilizados no ajuste dos pesos.
+
+Porém, na página 60, volta a afirmar categoricamente que os outros estudos treinaram com 19 sujeitos.
+
+Correção: alterar o cabeçalho da Tabela 11 para indicar sujeitos disponíveis para ajuste e validação, distinguindo os 14 sujeitos efetivamente usados para treinamento das suas redes.
+
+06. O contexto temporal do filtro FIR não foi considerado
+
+Páginas 35, 38 e 39
+
+O filtro FIR possui 1.101 coeficientes e é não causal, de fase zero.
+
+Isso significa que, mesmo na classificação denominada isolada, uma época filtrada pode conter influência de amostras temporalmente vizinhas, caso a filtragem tenha sido aplicada continuamente antes da segmentação.
+
+Para um FIR simétrico desse comprimento:
+
+\tau=\frac{1101-1}{2\cdot100}=5,5\text{ s}
+
+Portanto, existe uma extensão temporal de aproximadamente 5,5 segundos para cada lado.
+
+Isso não invalida seus resultados nem caracteriza necessariamente vazamento entre sujeitos.
+
+Correção: distinguir o contexto introduzido pelo pré-processamento do contexto explicitamente fornecido aos classificadores. A CNN isolada recebe uma época filtrada, não uma sequência de épocas.
+
+07. O texto atribui causalidade excessiva à comparação
+
+Página 53
+
+A variação no ponto de early stopping entre dobras não demonstra, por si só, que dois sujeitos sejam insuficientes para escolher o ponto de parada.
+
+É uma evidência compatível com essa hipótese, mas existem outras explicações possíveis, como diferenças entre os conjuntos de treinamento e a dinâmica de otimização.
+
+Correção: substituir “essa variação indica” por “essa variação sugere”.
+
+08. Identidade de métricas não garante identidade de previsões
+
+Página 45
+
+O texto afirma que reproduzir exatamente as métricas globais garante que os testes utilizam as mesmas previsões.
+
+Dois vetores distintos de previsões podem produzir a mesma acurácia, o mesmo F1-macro e até a mesma matriz de confusão.
+
+Correção: utilizar “confere a consistência das métricas reproduzidas”. Somente uma comparação elemento a elemento dos vetores de previsão permite garantir sua identidade.
+
+3. Ajustes menores
+
+Estes problemas devem ser corrigidos, mas não considero que comprometam cientificamente o trabalho.
+
+Página	Ajuste
+14	A legenda da Figura 1 menciona os 78 sujeitos, mas o fluxograma continua representando apenas os 20.
+18	Distinguir resolução espectral efetiva do espaçamento entre bins da FFT.
+23	Qualificar a relação da mobilidade de Hjorth com a frequência quadrática média para diferenças discretas.
+26	Esclarecer que a CNN retorna logits e que a softmax está implícita na função de perda.
+30	Mencionar a hipótese de simetria das diferenças no teste de Wilcoxon.
+45	Esclarecer se as famílias de hipóteses foram estabelecidas antes dos testes estatísticos, mas depois da análise exploratória.
+50	A expressão “melhores variantes” depende da métrica escolhida, pois o SVM linear apresenta maior acurácia que o RBF com contexto ±2.
+52	Substituir “não tem como distinguir” por “tem dificuldade em distinguir”.
+62	Substituir “todos os modelos tiveram desempenho menor” por “todos apresentaram menor acurácia”. Algumas métricas, como F1 do N1, aumentaram.
+65	Qualificar a superioridade como observada nas configurações avaliadas e dentro da análise exploratória.
+73	Especificar que a introdução de contexto melhorou os modelos nas comparações principais, não em todas as métricas e tamanhos de janela.
+73	Na proposta de classificação em tempo real, incluir também a necessidade de filtragem causal ou com latência controlada.
+
+4. O que eu não exigiria mais
+
+Considero os seguintes pontos limitações científicas aceitáveis para o escopo de um TCC, desde que permaneçam devidamente declarados:
+
+* Ausência de Transformers implementados.
+* Ausência de validação externa.
+* Ausência de otimização extensiva de hiperparâmetros.
+* Apenas três sementes na avaliação ampliada.
+* Ausência de ablação completa da capacidade paramétrica da BiLSTM.
+* Ausência de SVM com contexto ampliado na Sleep-EDF-78.
+* Uso de apenas um canal de EEG.
+* Resultados inferiores ao estado da arte em determinadas métricas.
+
+Não recomendo novos experimentos simplesmente para eliminar essas limitações.
+
+5. Avaliação da qualidade científica
+
+Avaliação subjetiva da qualidade documental, utilizando os mesmos critérios da revisão anterior.
+
+Versão 3.5
+
+7,7/10
+
+Versão 3.6
+
+8,7/10
+
+Fundamentação teórica
+
+8,5
+
+Processamento digital de sinais
+
+8,5
+
+Metodologia experimental
+
+9,0
+
+Rigor estatístico
+
+8,5
+
+Resultados e discussão
+
+9,0
+
+Originalidade científica
+
+7,5
+
+Atualização bibliográfica
+
+8,5
+
+Reprodutibilidade documentada
+
+9,5
+
+Redação e apresentação
+
+9,0
+
+Essa nota não representa uma previsão da avaliação da banca.
+
+6. Checklist final de entrega
+
+Pendências para encerramento
+
+0/8
+
+Corrigir os valores divergentes de F1-macro da página 63.
+
+Corrigir as oito inconsistências e imprecisões principais.
+
+Realizar os pequenos ajustes de redação técnica.
+
+Conferir referências e DOIs, especialmente os recém-adicionados.
+
+Verificar a correspondência entre o commit 7a2052b e os resultados apresentados.
+
+Conferir os registros de execução e a separação entre treino, validação e teste.
+
+Preencher os elementos pré-textuais conforme a etapa de entrega.
+
+Conferir a paginação, o sumário e a apresentação final.
+
+7. Veredito
+
+Pergunta	Avaliação
+Existe erro científico fatal comprovado?	Não identificado.
+Existem inconsistências numéricas?	Sim, pontuais.
+A metodologia é defensável?	Sim.
+Os objetivos foram cumpridos?	Conforme o documento, sim.
+Precisa de novos experimentos obrigatoriamente?	Não.
+Existe indício documental de fabricação de resultados?	Não identificado.
+Está próxima da versão definitiva?	Sim.
+
+Limite da revisão: nesta rodada, analisei o documento de 85 páginas e sua consistência interna. Não executei os scripts do GitHub, não reproduzi os experimentos e não verifiquei externamente cada referência adicionada. Essas verificações continuam pendentes.
+
+Magno, lembra do que conversamos sobre o ciclo infinito de revisão?
+
+Estamos chegando justamente nesse ponto.
+
+Minha recomendação é fazer uma versão 3.7 de acabamento, corrigir as inconsistências objetivas, verificar a integridade dos arquivos experimentais e encerrar o desenvolvimento científico da monografia.
+
+A partir daí, eu direcionaria aproximadamente 90% do seu esforço para dominar o conteúdo e preparar a defesa.
+
+Neste momento, considero que o risco de você não conseguir explicar adequadamente o próprio trabalho é mais relevante do que o risco decorrente das limitações metodológicas que ainda permanecem no documento.

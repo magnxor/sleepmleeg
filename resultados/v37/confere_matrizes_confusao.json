@@ -1,0 +1,23 @@
+{
+ "CNN+LSTM": {
+  "identicas": true,
+  "celulas_diferentes": 0,
+  "total_regenerado": 42307,
+  "total_original": 42307,
+  "maior_diferenca_absoluta": 0
+ },
+ "CNN por \u00e9poca": {
+  "identicas": true,
+  "celulas_diferentes": 0,
+  "total_regenerado": 42307,
+  "total_original": 42307,
+  "maior_diferenca_absoluta": 0
+ },
+ "RF + contexto \u00b12": {
+  "identicas": true,
+  "celulas_diferentes": 0,
+  "total_regenerado": 42307,
+  "total_original": 42307,
+  "maior_diferenca_absoluta": 0
+ }
+}

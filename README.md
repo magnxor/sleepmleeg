@@ -48,6 +48,14 @@ Os scripts calculam a raiz do projeto como a pasta acima de `codigo/`, e criam `
 
 Os notebooks `semana1_baseline_colab.ipynb`, `semana2_cnn_lstm_colab.ipynb` e `semana2_cnn_lstm_kaggle.ipynb` são as versões para Colab e Kaggle do mesmo código.
 
+### Monografia v3.5 (Holm e janela central)
+
+Estes scripts não retreinam os modelos. Usam os p-valores e os pesos já salvos.
+
+9. `codigo/holm_comparacoes_multiplas.py` aplica o procedimento de Holm às famílias de 8 hipóteses já testadas (4 métricas × 2 comparações). A saída é `resultados/v35/holm.json`.
+10. `codigo/avaliacao_janela_central.py` reavalia a CNN+BiLSTM na Sleep-EDF-20 com os mesmos pesos, dobras e semente 42, usando só a previsão central de cada janela de 15 épocas (sem agregar logits sobrepostos). A saída é `resultados/v35/janela_central.json` e `resultados/v35/predicoes_janela_central.npz`. Requer `dados/epocas_brutas_semana2.npz` e os checkpoints em `resultados/semana2/kaggle/` (os pesos não estão neste repositório; as previsões já estão).
+11. `codigo/verifica_delta_f.py` confere que a PSD do SciPy é unilateral e que omitir o fator Δf (0,25 Hz) só desloca o logaritmo da potência total por uma constante.
+
 ## Resultados (métricas globais, calculadas sobre todas as previsões fora da dobra)
 
 Tabelas copiadas dos arquivos `resultados/semana2/kaggle/tabela_comparativa_4_modelos.csv` e `resultados/sleepedf78/tabela_modelos_sleepedf78.csv`.

@@ -1,0 +1,2261 @@
+{
+ "tabelas": [
+  {
+   "tabela": "Tabela 4",
+   "modelo": "RF baseline (19)",
+   "campo": "Acurácia",
+   "texto": "0,783",
+   "arquivo": 0.7827,
+   "arredondado": "0,783",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 4",
+   "modelo": "RF baseline (19)",
+   "campo": "F1-macro",
+   "texto": "0,693",
+   "arquivo": 0.6927,
+   "arredondado": "0,693",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 4",
+   "modelo": "RF baseline (19)",
+   "campo": "κ",
+   "texto": "0,703",
+   "arquivo": 0.7026,
+   "arredondado": "0,703",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 4",
+   "modelo": "RF baseline (19)",
+   "campo": "F1 W",
+   "texto": "0,805",
+   "arquivo": 0.8047,
+   "arredondado": "0,805",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 4",
+   "modelo": "RF baseline (19)",
+   "campo": "F1 N1",
+   "texto": "0,247",
+   "arquivo": 0.2474,
+   "arredondado": "0,247",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 4",
+   "modelo": "RF baseline (19)",
+   "campo": "F1 N2",
+   "texto": "0,863",
+   "arquivo": 0.8628,
+   "arredondado": "0,863",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 4",
+   "modelo": "RF baseline (19)",
+   "campo": "F1 N3",
+   "texto": "0,860",
+   "arquivo": 0.8595,
+   "arredondado": "0,860",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 4",
+   "modelo": "RF baseline (19)",
+   "campo": "F1 REM",
+   "texto": "0,689",
+   "arquivo": 0.689,
+   "arredondado": "0,689",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 4",
+   "modelo": "RF + contexto (95)",
+   "campo": "Acurácia",
+   "texto": "0,815",
+   "arquivo": 0.8152,
+   "arredondado": "0,815",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 4",
+   "modelo": "RF + contexto (95)",
+   "campo": "F1-macro",
+   "texto": "0,727",
+   "arquivo": 0.7274,
+   "arredondado": "0,727",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 4",
+   "modelo": "RF + contexto (95)",
+   "campo": "κ",
+   "texto": "0,746",
+   "arquivo": 0.7457,
+   "arredondado": "0,746",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 4",
+   "modelo": "RF + contexto (95)",
+   "campo": "F1 W",
+   "texto": "0,853",
+   "arquivo": 0.8533,
+   "arredondado": "0,853",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 4",
+   "modelo": "RF + contexto (95)",
+   "campo": "F1 N1",
+   "texto": "0,285",
+   "arquivo": 0.2847,
+   "arredondado": "0,285",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 4",
+   "modelo": "RF + contexto (95)",
+   "campo": "F1 N2",
+   "texto": "0,875",
+   "arquivo": 0.8748,
+   "arredondado": "0,875",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 4",
+   "modelo": "RF + contexto (95)",
+   "campo": "F1 N3",
+   "texto": "0,873",
+   "arquivo": 0.8733,
+   "arredondado": "0,873",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 4",
+   "modelo": "RF + contexto (95)",
+   "campo": "F1 REM",
+   "texto": "0,751",
+   "arquivo": 0.7507,
+   "arredondado": "0,751",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 5",
+   "modelo": "SVM linear (19)",
+   "campo": "Acurácia",
+   "texto": "0,756",
+   "arquivo": 0.7564,
+   "arredondado": "0,756",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 5",
+   "modelo": "SVM linear (19)",
+   "campo": "F1-macro",
+   "texto": "0,672",
+   "arquivo": 0.6716,
+   "arredondado": "0,672",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 5",
+   "modelo": "SVM linear (19)",
+   "campo": "κ",
+   "texto": "0,670",
+   "arquivo": 0.6703,
+   "arredondado": "0,670",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 5",
+   "modelo": "SVM linear (19)",
+   "campo": "F1 W",
+   "texto": "0,768",
+   "arquivo": 0.7679,
+   "arredondado": "0,768",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 5",
+   "modelo": "SVM linear (19)",
+   "campo": "F1 N1",
+   "texto": "0,253",
+   "arquivo": 0.2529,
+   "arredondado": "0,253",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 5",
+   "modelo": "SVM linear (19)",
+   "campo": "F1 N2",
+   "texto": "0,848",
+   "arquivo": 0.8482,
+   "arredondado": "0,848",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 5",
+   "modelo": "SVM linear (19)",
+   "campo": "F1 N3",
+   "texto": "0,828",
+   "arquivo": 0.8276,
+   "arredondado": "0,828",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 5",
+   "modelo": "SVM linear (19)",
+   "campo": "F1 REM",
+   "texto": "0,661",
+   "arquivo": 0.6615,
+   "arredondado": "0,661",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 5",
+   "modelo": "SVM RBF (19)",
+   "campo": "Acurácia",
+   "texto": "0,751",
+   "arquivo": 0.7511,
+   "arredondado": "0,751",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 5",
+   "modelo": "SVM RBF (19)",
+   "campo": "F1-macro",
+   "texto": "0,694",
+   "arquivo": 0.6945,
+   "arredondado": "0,695",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 5",
+   "modelo": "SVM RBF (19)",
+   "campo": "κ",
+   "texto": "0,670",
+   "arquivo": 0.6703,
+   "arredondado": "0,670",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 5",
+   "modelo": "SVM RBF (19)",
+   "campo": "F1 W",
+   "texto": "0,782",
+   "arquivo": 0.7823,
+   "arredondado": "0,782",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 5",
+   "modelo": "SVM RBF (19)",
+   "campo": "F1 N1",
+   "texto": "0,324",
+   "arquivo": 0.3241,
+   "arredondado": "0,324",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 5",
+   "modelo": "SVM RBF (19)",
+   "campo": "F1 N2",
+   "texto": "0,844",
+   "arquivo": 0.8435,
+   "arredondado": "0,844",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 5",
+   "modelo": "SVM RBF (19)",
+   "campo": "F1 N3",
+   "texto": "0,844",
+   "arquivo": 0.8439,
+   "arredondado": "0,844",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 5",
+   "modelo": "SVM RBF (19)",
+   "campo": "F1 REM",
+   "texto": "0,679",
+   "arquivo": 0.6787,
+   "arredondado": "0,679",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 5",
+   "modelo": "SVM linear + contexto (95)",
+   "campo": "Acurácia",
+   "texto": "0,796",
+   "arquivo": 0.7964,
+   "arredondado": "0,796",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 5",
+   "modelo": "SVM linear + contexto (95)",
+   "campo": "F1-macro",
+   "texto": "0,729",
+   "arquivo": 0.7293,
+   "arredondado": "0,729",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 5",
+   "modelo": "SVM linear + contexto (95)",
+   "campo": "κ",
+   "texto": "0,724",
+   "arquivo": 0.7245,
+   "arredondado": "0,725",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 5",
+   "modelo": "SVM linear + contexto (95)",
+   "campo": "F1 W",
+   "texto": "0,821",
+   "arquivo": 0.8213,
+   "arredondado": "0,821",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 5",
+   "modelo": "SVM linear + contexto (95)",
+   "campo": "F1 N1",
+   "texto": "0,382",
+   "arquivo": 0.3819,
+   "arredondado": "0,382",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 5",
+   "modelo": "SVM linear + contexto (95)",
+   "campo": "F1 N2",
+   "texto": "0,865",
+   "arquivo": 0.8653,
+   "arredondado": "0,865",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 5",
+   "modelo": "SVM linear + contexto (95)",
+   "campo": "F1 N3",
+   "texto": "0,843",
+   "arquivo": 0.8428,
+   "arredondado": "0,843",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 5",
+   "modelo": "SVM linear + contexto (95)",
+   "campo": "F1 REM",
+   "texto": "0,735",
+   "arquivo": 0.7351,
+   "arredondado": "0,735",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 5",
+   "modelo": "SVM RBF + contexto (95)",
+   "campo": "Acurácia",
+   "texto": "0,790",
+   "arquivo": 0.7904,
+   "arredondado": "0,790",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 5",
+   "modelo": "SVM RBF + contexto (95)",
+   "campo": "F1-macro",
+   "texto": "0,740",
+   "arquivo": 0.7405,
+   "arredondado": "0,741",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 5",
+   "modelo": "SVM RBF + contexto (95)",
+   "campo": "κ",
+   "texto": "0,721",
+   "arquivo": 0.721,
+   "arredondado": "0,721",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 5",
+   "modelo": "SVM RBF + contexto (95)",
+   "campo": "F1 W",
+   "texto": "0,836",
+   "arquivo": 0.8357,
+   "arredondado": "0,836",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 5",
+   "modelo": "SVM RBF + contexto (95)",
+   "campo": "F1 N1",
+   "texto": "0,411",
+   "arquivo": 0.4108,
+   "arredondado": "0,411",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 5",
+   "modelo": "SVM RBF + contexto (95)",
+   "campo": "F1 N2",
+   "texto": "0,854",
+   "arquivo": 0.8538,
+   "arredondado": "0,854",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 5",
+   "modelo": "SVM RBF + contexto (95)",
+   "campo": "F1 N3",
+   "texto": "0,858",
+   "arquivo": 0.8576,
+   "arredondado": "0,858",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 5",
+   "modelo": "SVM RBF + contexto (95)",
+   "campo": "F1 REM",
+   "texto": "0,745",
+   "arquivo": 0.7446,
+   "arredondado": "0,745",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 7",
+   "modelo": "CNN por época",
+   "campo": "Acurácia",
+   "texto": "0,733",
+   "arquivo": 0.7334,
+   "arredondado": "0,733",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 7",
+   "modelo": "CNN por época",
+   "campo": "F1-macro",
+   "texto": "0,688",
+   "arquivo": 0.6883,
+   "arredondado": "0,688",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 7",
+   "modelo": "CNN por época",
+   "campo": "κ",
+   "texto": "0,652",
+   "arquivo": 0.6519,
+   "arredondado": "0,652",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 7",
+   "modelo": "CNN por época",
+   "campo": "F1 W",
+   "texto": "0,824",
+   "arquivo": 0.8236,
+   "arredondado": "0,824",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 7",
+   "modelo": "CNN por época",
+   "campo": "F1 N1",
+   "texto": "0,322",
+   "arquivo": 0.322,
+   "arredondado": "0,322",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 7",
+   "modelo": "CNN por época",
+   "campo": "F1 N2",
+   "texto": "0,810",
+   "arquivo": 0.8099,
+   "arredondado": "0,810",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 7",
+   "modelo": "CNN por época",
+   "campo": "F1 N3",
+   "texto": "0,805",
+   "arquivo": 0.8052,
+   "arredondado": "0,805",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 7",
+   "modelo": "CNN por época",
+   "campo": "F1 REM",
+   "texto": "0,681",
+   "arquivo": 0.6805,
+   "arredondado": "0,680",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 7",
+   "modelo": "CNN+LSTM",
+   "campo": "Acurácia",
+   "texto": "0,808",
+   "arquivo": 0.8084,
+   "arredondado": "0,808",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 7",
+   "modelo": "CNN+LSTM",
+   "campo": "F1-macro",
+   "texto": "0,765",
+   "arquivo": 0.7648,
+   "arredondado": "0,765",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 7",
+   "modelo": "CNN+LSTM",
+   "campo": "κ",
+   "texto": "0,744",
+   "arquivo": 0.744,
+   "arredondado": "0,744",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 7",
+   "modelo": "CNN+LSTM",
+   "campo": "F1 W",
+   "texto": "0,882",
+   "arquivo": 0.8821,
+   "arredondado": "0,882",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 7",
+   "modelo": "CNN+LSTM",
+   "campo": "F1 N1",
+   "texto": "0,437",
+   "arquivo": 0.4373,
+   "arredondado": "0,437",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 7",
+   "modelo": "CNN+LSTM",
+   "campo": "F1 N2",
+   "texto": "0,844",
+   "arquivo": 0.844,
+   "arredondado": "0,844",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 7",
+   "modelo": "CNN+LSTM",
+   "campo": "F1 N3",
+   "texto": "0,827",
+   "arquivo": 0.8266,
+   "arredondado": "0,827",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 7",
+   "modelo": "CNN+LSTM",
+   "campo": "F1 REM",
+   "texto": "0,834",
+   "arquivo": 0.8342,
+   "arredondado": "0,834",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 9",
+   "modelo": "RF baseline",
+   "campo": "Acurácia",
+   "texto": "0,783",
+   "arquivo": 0.7827,
+   "arredondado": "0,783",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 9",
+   "modelo": "RF baseline",
+   "campo": "F1-macro",
+   "texto": "0,693",
+   "arquivo": 0.6927,
+   "arredondado": "0,693",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 9",
+   "modelo": "RF baseline",
+   "campo": "κ",
+   "texto": "0,703",
+   "arquivo": 0.7026,
+   "arredondado": "0,703",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 9",
+   "modelo": "RF baseline",
+   "campo": "F1 N1",
+   "texto": "0,247",
+   "arquivo": 0.2474,
+   "arredondado": "0,247",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 9",
+   "modelo": "RF + contexto",
+   "campo": "Acurácia",
+   "texto": "0,815",
+   "arquivo": 0.8152,
+   "arredondado": "0,815",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 9",
+   "modelo": "RF + contexto",
+   "campo": "F1-macro",
+   "texto": "0,727",
+   "arquivo": 0.7274,
+   "arredondado": "0,727",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 9",
+   "modelo": "RF + contexto",
+   "campo": "κ",
+   "texto": "0,746",
+   "arquivo": 0.7457,
+   "arredondado": "0,746",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 9",
+   "modelo": "RF + contexto",
+   "campo": "F1 N1",
+   "texto": "0,285",
+   "arquivo": 0.2847,
+   "arredondado": "0,285",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 9",
+   "modelo": "SVM RBF baseline",
+   "campo": "Acurácia",
+   "texto": "0,751",
+   "arquivo": 0.7511,
+   "arredondado": "0,751",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 9",
+   "modelo": "SVM RBF baseline",
+   "campo": "F1-macro",
+   "texto": "0,694",
+   "arquivo": 0.6945,
+   "arredondado": "0,695",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 9",
+   "modelo": "SVM RBF baseline",
+   "campo": "κ",
+   "texto": "0,670",
+   "arquivo": 0.6703,
+   "arredondado": "0,670",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 9",
+   "modelo": "SVM RBF baseline",
+   "campo": "F1 N1",
+   "texto": "0,324",
+   "arquivo": 0.3241,
+   "arredondado": "0,324",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 9",
+   "modelo": "SVM RBF + contexto",
+   "campo": "Acurácia",
+   "texto": "0,790",
+   "arquivo": 0.7904,
+   "arredondado": "0,790",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 9",
+   "modelo": "SVM RBF + contexto",
+   "campo": "F1-macro",
+   "texto": "0,740",
+   "arquivo": 0.7405,
+   "arredondado": "0,741",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 9",
+   "modelo": "SVM RBF + contexto",
+   "campo": "κ",
+   "texto": "0,721",
+   "arquivo": 0.721,
+   "arredondado": "0,721",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 9",
+   "modelo": "SVM RBF + contexto",
+   "campo": "F1 N1",
+   "texto": "0,411",
+   "arquivo": 0.4108,
+   "arredondado": "0,411",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 9",
+   "modelo": "CNN por época",
+   "campo": "Acurácia",
+   "texto": "0,733",
+   "arquivo": 0.7334,
+   "arredondado": "0,733",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 9",
+   "modelo": "CNN por época",
+   "campo": "F1-macro",
+   "texto": "0,688",
+   "arquivo": 0.6883,
+   "arredondado": "0,688",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 9",
+   "modelo": "CNN por época",
+   "campo": "κ",
+   "texto": "0,652",
+   "arquivo": 0.6519,
+   "arredondado": "0,652",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 9",
+   "modelo": "CNN por época",
+   "campo": "F1 N1",
+   "texto": "0,322",
+   "arquivo": 0.322,
+   "arredondado": "0,322",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 9",
+   "modelo": "CNN+LSTM",
+   "campo": "Acurácia",
+   "texto": "0,808",
+   "arquivo": 0.8084,
+   "arredondado": "0,808",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 9",
+   "modelo": "CNN+LSTM",
+   "campo": "F1-macro",
+   "texto": "0,765",
+   "arquivo": 0.7648,
+   "arredondado": "0,765",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 9",
+   "modelo": "CNN+LSTM",
+   "campo": "κ",
+   "texto": "0,744",
+   "arquivo": 0.744,
+   "arredondado": "0,744",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 9",
+   "modelo": "CNN+LSTM",
+   "campo": "F1 N1",
+   "texto": "0,437",
+   "arquivo": 0.4373,
+   "arredondado": "0,437",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 12",
+   "modelo": "RF baseline",
+   "campo": "Acurácia",
+   "texto": "0,7387",
+   "arquivo": 0.7387,
+   "arredondado": "0,7387",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 12",
+   "modelo": "RF baseline",
+   "campo": "F1-macro",
+   "texto": "0,6497",
+   "arquivo": 0.6497,
+   "arredondado": "0,6497",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 12",
+   "modelo": "RF baseline",
+   "campo": "κ",
+   "texto": "0,6362",
+   "arquivo": 0.6362,
+   "arredondado": "0,6362",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 12",
+   "modelo": "RF baseline",
+   "campo": "F1 W",
+   "texto": "0,8511",
+   "arquivo": 0.8511,
+   "arredondado": "0,8511",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 12",
+   "modelo": "RF baseline",
+   "campo": "F1 N1",
+   "texto": "0,2431",
+   "arquivo": 0.2431,
+   "arredondado": "0,2431",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 12",
+   "modelo": "RF baseline",
+   "campo": "F1 N2",
+   "texto": "0,8109",
+   "arquivo": 0.8109,
+   "arredondado": "0,8109",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 12",
+   "modelo": "RF baseline",
+   "campo": "F1 N3",
+   "texto": "0,7834",
+   "arquivo": 0.7834,
+   "arredondado": "0,7834",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 12",
+   "modelo": "RF baseline",
+   "campo": "F1 REM",
+   "texto": "0,5599",
+   "arquivo": 0.5599,
+   "arredondado": "0,5599",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 12",
+   "modelo": "RF + contexto ±2",
+   "campo": "Acurácia",
+   "texto": "0,7749",
+   "arquivo": 0.7749,
+   "arredondado": "0,7749",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 12",
+   "modelo": "RF + contexto ±2",
+   "campo": "F1-macro",
+   "texto": "0,6903",
+   "arquivo": 0.6903,
+   "arredondado": "0,6903",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 12",
+   "modelo": "RF + contexto ±2",
+   "campo": "κ",
+   "texto": "0,6849",
+   "arquivo": 0.6849,
+   "arredondado": "0,6849",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 12",
+   "modelo": "RF + contexto ±2",
+   "campo": "F1 W",
+   "texto": "0,8765",
+   "arquivo": 0.8765,
+   "arredondado": "0,8765",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 12",
+   "modelo": "RF + contexto ±2",
+   "campo": "F1 N1",
+   "texto": "0,3075",
+   "arquivo": 0.3075,
+   "arredondado": "0,3075",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 12",
+   "modelo": "RF + contexto ±2",
+   "campo": "F1 N2",
+   "texto": "0,8285",
+   "arquivo": 0.8285,
+   "arredondado": "0,8285",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 12",
+   "modelo": "RF + contexto ±2",
+   "campo": "F1 N3",
+   "texto": "0,7946",
+   "arquivo": 0.7946,
+   "arredondado": "0,7946",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 12",
+   "modelo": "RF + contexto ±2",
+   "campo": "F1 REM",
+   "texto": "0,6443",
+   "arquivo": 0.6443,
+   "arredondado": "0,6443",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 12",
+   "modelo": "SVM RBF baseline",
+   "campo": "Acurácia",
+   "texto": "0,6950",
+   "arquivo": 0.695,
+   "arredondado": "0,6950",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 12",
+   "modelo": "SVM RBF baseline",
+   "campo": "F1-macro",
+   "texto": "0,6505",
+   "arquivo": 0.6505,
+   "arredondado": "0,6505",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 12",
+   "modelo": "SVM RBF baseline",
+   "campo": "κ",
+   "texto": "0,5984",
+   "arquivo": 0.5984,
+   "arredondado": "0,5984",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 12",
+   "modelo": "SVM RBF baseline",
+   "campo": "F1 W",
+   "texto": "0,8321",
+   "arquivo": 0.8321,
+   "arredondado": "0,8321",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 12",
+   "modelo": "SVM RBF baseline",
+   "campo": "F1 N1",
+   "texto": "0,3574",
+   "arquivo": 0.3574,
+   "arredondado": "0,3574",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 12",
+   "modelo": "SVM RBF baseline",
+   "campo": "F1 N2",
+   "texto": "0,7624",
+   "arquivo": 0.7624,
+   "arredondado": "0,7624",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 12",
+   "modelo": "SVM RBF baseline",
+   "campo": "F1 N3",
+   "texto": "0,7323",
+   "arquivo": 0.7323,
+   "arredondado": "0,7323",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 12",
+   "modelo": "SVM RBF baseline",
+   "campo": "F1 REM",
+   "texto": "0,5684",
+   "arquivo": 0.5684,
+   "arredondado": "0,5684",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 12",
+   "modelo": "SVM RBF + contexto ±2",
+   "campo": "Acurácia",
+   "texto": "0,7499",
+   "arquivo": 0.7499,
+   "arredondado": "0,7499",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 12",
+   "modelo": "SVM RBF + contexto ±2",
+   "campo": "F1-macro",
+   "texto": "0,7052",
+   "arquivo": 0.7052,
+   "arredondado": "0,7052",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 12",
+   "modelo": "SVM RBF + contexto ±2",
+   "campo": "κ",
+   "texto": "0,6679",
+   "arquivo": 0.6679,
+   "arredondado": "0,6679",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 12",
+   "modelo": "SVM RBF + contexto ±2",
+   "campo": "F1 W",
+   "texto": "0,8742",
+   "arquivo": 0.8742,
+   "arredondado": "0,8742",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 12",
+   "modelo": "SVM RBF + contexto ±2",
+   "campo": "F1 N1",
+   "texto": "0,4270",
+   "arquivo": 0.427,
+   "arredondado": "0,4270",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 12",
+   "modelo": "SVM RBF + contexto ±2",
+   "campo": "F1 N2",
+   "texto": "0,7941",
+   "arquivo": 0.7941,
+   "arredondado": "0,7941",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 12",
+   "modelo": "SVM RBF + contexto ±2",
+   "campo": "F1 N3",
+   "texto": "0,7556",
+   "arquivo": 0.7556,
+   "arredondado": "0,7556",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 12",
+   "modelo": "SVM RBF + contexto ±2",
+   "campo": "F1 REM",
+   "texto": "0,6750",
+   "arquivo": 0.675,
+   "arredondado": "0,6750",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 12",
+   "modelo": "SVM linear baseline",
+   "campo": "Acurácia",
+   "texto": "0,7045",
+   "arquivo": 0.7045,
+   "arredondado": "0,7045",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 12",
+   "modelo": "SVM linear baseline",
+   "campo": "F1-macro",
+   "texto": "0,6170",
+   "arquivo": 0.617,
+   "arredondado": "0,6170",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 12",
+   "modelo": "SVM linear baseline",
+   "campo": "κ",
+   "texto": "0,5939",
+   "arquivo": 0.5939,
+   "arredondado": "0,5939",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 12",
+   "modelo": "SVM linear baseline",
+   "campo": "F1 W",
+   "texto": "0,8144",
+   "arquivo": 0.8144,
+   "arredondado": "0,8144",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 12",
+   "modelo": "SVM linear baseline",
+   "campo": "F1 N1",
+   "texto": "0,2306",
+   "arquivo": 0.2306,
+   "arredondado": "0,2306",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 12",
+   "modelo": "SVM linear baseline",
+   "campo": "F1 N2",
+   "texto": "0,7796",
+   "arquivo": 0.7796,
+   "arredondado": "0,7796",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 12",
+   "modelo": "SVM linear baseline",
+   "campo": "F1 N3",
+   "texto": "0,7277",
+   "arquivo": 0.7277,
+   "arredondado": "0,7277",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 12",
+   "modelo": "SVM linear baseline",
+   "campo": "F1 REM",
+   "texto": "0,5326",
+   "arquivo": 0.5326,
+   "arredondado": "0,5326",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 12",
+   "modelo": "SVM linear + contexto ±2",
+   "campo": "Acurácia",
+   "texto": "0,7475",
+   "arquivo": 0.7475,
+   "arredondado": "0,7475",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 12",
+   "modelo": "SVM linear + contexto ±2",
+   "campo": "F1-macro",
+   "texto": "0,6714",
+   "arquivo": 0.6714,
+   "arredondado": "0,6714",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 12",
+   "modelo": "SVM linear + contexto ±2",
+   "campo": "κ",
+   "texto": "0,6539",
+   "arquivo": 0.6539,
+   "arredondado": "0,6539",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 12",
+   "modelo": "SVM linear + contexto ±2",
+   "campo": "F1 W",
+   "texto": "0,8530",
+   "arquivo": 0.853,
+   "arredondado": "0,8530",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 12",
+   "modelo": "SVM linear + contexto ±2",
+   "campo": "F1 N1",
+   "texto": "0,3215",
+   "arquivo": 0.3215,
+   "arredondado": "0,3215",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 12",
+   "modelo": "SVM linear + contexto ±2",
+   "campo": "F1 N2",
+   "texto": "0,8096",
+   "arquivo": 0.8096,
+   "arredondado": "0,8096",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 12",
+   "modelo": "SVM linear + contexto ±2",
+   "campo": "F1 N3",
+   "texto": "0,7566",
+   "arquivo": 0.7566,
+   "arredondado": "0,7566",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 12",
+   "modelo": "SVM linear + contexto ±2",
+   "campo": "F1 REM",
+   "texto": "0,6163",
+   "arquivo": 0.6163,
+   "arredondado": "0,6163",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 12",
+   "modelo": "CNN por época (semente 42)",
+   "campo": "Acurácia",
+   "texto": "0,7072",
+   "arquivo": 0.7072,
+   "arredondado": "0,7072",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 12",
+   "modelo": "CNN por época (semente 42)",
+   "campo": "F1-macro",
+   "texto": "0,6652",
+   "arquivo": 0.6652,
+   "arredondado": "0,6652",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 12",
+   "modelo": "CNN por época (semente 42)",
+   "campo": "κ",
+   "texto": "0,6187",
+   "arquivo": 0.6187,
+   "arredondado": "0,6187",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 12",
+   "modelo": "CNN por época (semente 42)",
+   "campo": "F1 W",
+   "texto": "0,8698",
+   "arquivo": 0.8698,
+   "arredondado": "0,8698",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 12",
+   "modelo": "CNN por época (semente 42)",
+   "campo": "F1 N1",
+   "texto": "0,4163",
+   "arquivo": 0.4163,
+   "arredondado": "0,4163",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 12",
+   "modelo": "CNN por época (semente 42)",
+   "campo": "F1 N2",
+   "texto": "0,7288",
+   "arquivo": 0.7288,
+   "arredondado": "0,7288",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 12",
+   "modelo": "CNN por época (semente 42)",
+   "campo": "F1 N3",
+   "texto": "0,6497",
+   "arquivo": 0.6497,
+   "arredondado": "0,6497",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 12",
+   "modelo": "CNN por época (semente 42)",
+   "campo": "F1 REM",
+   "texto": "0,6614",
+   "arquivo": 0.6614,
+   "arredondado": "0,6614",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 12",
+   "modelo": "CNN+LSTM (semente 42)",
+   "campo": "Acurácia",
+   "texto": "0,7945",
+   "arquivo": 0.7945,
+   "arredondado": "0,7945",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 12",
+   "modelo": "CNN+LSTM (semente 42)",
+   "campo": "F1-macro",
+   "texto": "0,7522",
+   "arquivo": 0.7522,
+   "arredondado": "0,7522",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 12",
+   "modelo": "CNN+LSTM (semente 42)",
+   "campo": "κ",
+   "texto": "0,7258",
+   "arquivo": 0.7258,
+   "arredondado": "0,7258",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 12",
+   "modelo": "CNN+LSTM (semente 42)",
+   "campo": "F1 W",
+   "texto": "0,9149",
+   "arquivo": 0.9149,
+   "arredondado": "0,9149",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 12",
+   "modelo": "CNN+LSTM (semente 42)",
+   "campo": "F1 N1",
+   "texto": "0,5162",
+   "arquivo": 0.5162,
+   "arredondado": "0,5162",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 12",
+   "modelo": "CNN+LSTM (semente 42)",
+   "campo": "F1 N2",
+   "texto": "0,7996",
+   "arquivo": 0.7996,
+   "arredondado": "0,7996",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 12",
+   "modelo": "CNN+LSTM (semente 42)",
+   "campo": "F1 N3",
+   "texto": "0,7077",
+   "arquivo": 0.7077,
+   "arredondado": "0,7077",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 12",
+   "modelo": "CNN+LSTM (semente 42)",
+   "campo": "F1 REM",
+   "texto": "0,8226",
+   "arquivo": 0.8226,
+   "arredondado": "0,8226",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 12",
+   "modelo": "CNN+LSTM (semente 43)",
+   "status": "nome não encontrado no texto",
+   "presentes": [
+    "RF baseline",
+    "RF + contexto ±2",
+    "SVM RBF baseline",
+    "SVM RBF + contexto ±2",
+    "SVM linear baseline",
+    "SVM linear + contexto ±2",
+    "CNN por época (semente 42)",
+    "CNN+LSTM (semente 42)",
+    "CNN+LSTM (3 sementes): média",
+    "CNN+LSTM (3 sementes): desvio padrão"
+   ]
+  },
+  {
+   "tabela": "Tabela 12",
+   "modelo": "CNN+LSTM (semente 44)",
+   "status": "nome não encontrado no texto",
+   "presentes": [
+    "RF baseline",
+    "RF + contexto ±2",
+    "SVM RBF baseline",
+    "SVM RBF + contexto ±2",
+    "SVM linear baseline",
+    "SVM linear + contexto ±2",
+    "CNN por época (semente 42)",
+    "CNN+LSTM (semente 42)",
+    "CNN+LSTM (3 sementes): média",
+    "CNN+LSTM (3 sementes): desvio padrão"
+   ]
+  },
+  {
+   "tabela": "Tabela 16",
+   "modelo": "Random Forest ±2",
+   "campo": "Acurácia",
+   "texto": "0,8152",
+   "arquivo": 0.8152,
+   "arredondado": "0,8152",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 16",
+   "modelo": "Random Forest ±2",
+   "campo": "F1-macro",
+   "texto": "0,7274",
+   "arquivo": 0.7274,
+   "arredondado": "0,7274",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 16",
+   "modelo": "Random Forest ±2",
+   "campo": "κ",
+   "texto": "0,7457",
+   "arquivo": 0.7457,
+   "arredondado": "0,7457",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 16",
+   "modelo": "Random Forest ±2",
+   "campo": "F1 N1",
+   "texto": "0,2847",
+   "arquivo": 0.2847,
+   "arredondado": "0,2847",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 16",
+   "modelo": "Random Forest ±7",
+   "campo": "Acurácia",
+   "texto": "0,8171",
+   "arquivo": 0.8170515517526651,
+   "arredondado": "0,8171",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 16",
+   "modelo": "Random Forest ±7",
+   "campo": "F1-macro",
+   "texto": "0,7229",
+   "arquivo": 0.7229240776890948,
+   "arredondado": "0,7229",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 16",
+   "modelo": "Random Forest ±7",
+   "campo": "κ",
+   "texto": "0,7468",
+   "arquivo": 0.7467814390154468,
+   "arredondado": "0,7468",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 16",
+   "modelo": "Random Forest ±7",
+   "campo": "F1 N1",
+   "texto": "0,2519",
+   "arquivo": 0.2519102785309342,
+   "arredondado": "0,2519",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 16",
+   "modelo": "SVM linear ±2",
+   "campo": "Acurácia",
+   "texto": "0,7964",
+   "arquivo": 0.7964,
+   "arredondado": "0,7964",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 16",
+   "modelo": "SVM linear ±2",
+   "campo": "F1-macro",
+   "texto": "0,7293",
+   "arquivo": 0.7293,
+   "arredondado": "0,7293",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 16",
+   "modelo": "SVM linear ±2",
+   "campo": "κ",
+   "texto": "0,7245",
+   "arquivo": 0.7245,
+   "arredondado": "0,7245",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 16",
+   "modelo": "SVM linear ±2",
+   "campo": "F1 N1",
+   "texto": "0,3819",
+   "arquivo": 0.3819,
+   "arredondado": "0,3819",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 16",
+   "modelo": "SVM linear ±7",
+   "campo": "Acurácia",
+   "texto": "0,8085",
+   "arquivo": 0.8085423216016262,
+   "arredondado": "0,8085",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 16",
+   "modelo": "SVM linear ±7",
+   "campo": "F1-macro",
+   "texto": "0,7486",
+   "arquivo": 0.7486438166774155,
+   "arredondado": "0,7486",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 16",
+   "modelo": "SVM linear ±7",
+   "campo": "κ",
+   "texto": "0,7410",
+   "arquivo": 0.740965017094886,
+   "arredondado": "0,7410",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 16",
+   "modelo": "SVM linear ±7",
+   "campo": "F1 N1",
+   "texto": "0,4309",
+   "arquivo": 0.4309116809116809,
+   "arredondado": "0,4309",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 16",
+   "modelo": "SVM RBF ±2",
+   "campo": "Acurácia",
+   "texto": "0,7904",
+   "arquivo": 0.7904,
+   "arredondado": "0,7904",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 16",
+   "modelo": "SVM RBF ±2",
+   "campo": "F1-macro",
+   "texto": "0,7405",
+   "arquivo": 0.7405,
+   "arredondado": "0,7405",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 16",
+   "modelo": "SVM RBF ±2",
+   "campo": "κ",
+   "texto": "0,7210",
+   "arquivo": 0.721,
+   "arredondado": "0,7210",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 16",
+   "modelo": "SVM RBF ±2",
+   "campo": "F1 N1",
+   "texto": "0,4108",
+   "arquivo": 0.4108,
+   "arredondado": "0,4108",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 16",
+   "modelo": "SVM RBF ±7",
+   "campo": "Acurácia",
+   "texto": "0,7979",
+   "arquivo": 0.7978821471624081,
+   "arredondado": "0,7979",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 16",
+   "modelo": "SVM RBF ±7",
+   "campo": "F1-macro",
+   "texto": "0,7475",
+   "arquivo": 0.7475072760396587,
+   "arredondado": "0,7475",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 16",
+   "modelo": "SVM RBF ±7",
+   "campo": "κ",
+   "texto": "0,7298",
+   "arquivo": 0.7298016053013334,
+   "arredondado": "0,7298",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 16",
+   "modelo": "SVM RBF ±7",
+   "campo": "F1 N1",
+   "texto": "0,4287",
+   "arquivo": 0.42867404108605084,
+   "arredondado": "0,4287",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 16",
+   "modelo": "CNN+LSTM 15 épocas",
+   "campo": "Acurácia",
+   "texto": "0,8084",
+   "arquivo": 0.8084,
+   "arredondado": "0,8084",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 16",
+   "modelo": "CNN+LSTM 15 épocas",
+   "campo": "F1-macro",
+   "texto": "0,7648",
+   "arquivo": 0.7648,
+   "arredondado": "0,7648",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 16",
+   "modelo": "CNN+LSTM 15 épocas",
+   "campo": "κ",
+   "texto": "0,7440",
+   "arquivo": 0.744,
+   "arredondado": "0,7440",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 16",
+   "modelo": "CNN+LSTM 15 épocas",
+   "campo": "F1 N1",
+   "texto": "0,4373",
+   "arquivo": 0.4373,
+   "arredondado": "0,4373",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 17",
+   "modelo": "CNN+LSTM agregada (forma das demais tabelas)",
+   "campo": "Acurácia",
+   "texto": "0,8084",
+   "arquivo": 0.8083768643486894,
+   "arredondado": "0,8084",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 17",
+   "modelo": "CNN+LSTM agregada (forma das demais tabelas)",
+   "campo": "F1-macro",
+   "texto": "0,7648",
+   "arquivo": 0.7648271869927418,
+   "arredondado": "0,7648",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 17",
+   "modelo": "CNN+LSTM agregada (forma das demais tabelas)",
+   "campo": "κ",
+   "texto": "0,7440",
+   "arquivo": 0.7440311814508,
+   "arredondado": "0,7440",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 17",
+   "modelo": "CNN+LSTM agregada (forma das demais tabelas)",
+   "campo": "F1 N1",
+   "texto": "0,4373",
+   "arquivo": 0.4373199749530369,
+   "arredondado": "0,4373",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 17",
+   "modelo": "CNN+LSTM só a previsão central",
+   "campo": "Acurácia",
+   "texto": "0,8062",
+   "arquivo": 0.806178646559671,
+   "arredondado": "0,8062",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 17",
+   "modelo": "CNN+LSTM só a previsão central",
+   "campo": "F1-macro",
+   "texto": "0,7613",
+   "arquivo": 0.7612998900170227,
+   "arredondado": "0,7613",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 17",
+   "modelo": "CNN+LSTM só a previsão central",
+   "campo": "κ",
+   "texto": "0,7409",
+   "arquivo": 0.740860635246071,
+   "arredondado": "0,7409",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 17",
+   "modelo": "CNN+LSTM só a previsão central",
+   "campo": "F1 N1",
+   "texto": "0,4256",
+   "arquivo": 0.4256229549458847,
+   "arredondado": "0,4256",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 17",
+   "modelo": "Random Forest ±7",
+   "campo": "Acurácia",
+   "texto": "0,8171",
+   "arquivo": 0.8170515517526651,
+   "arredondado": "0,8171",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 17",
+   "modelo": "Random Forest ±7",
+   "campo": "F1-macro",
+   "texto": "0,7229",
+   "arquivo": 0.7229240776890948,
+   "arredondado": "0,7229",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 17",
+   "modelo": "Random Forest ±7",
+   "campo": "κ",
+   "texto": "0,7468",
+   "arquivo": 0.7467814390154468,
+   "arredondado": "0,7468",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 17",
+   "modelo": "Random Forest ±7",
+   "campo": "F1 N1",
+   "texto": "0,2519",
+   "arquivo": 0.2519102785309342,
+   "arredondado": "0,2519",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 17",
+   "modelo": "SVM linear ±7",
+   "campo": "Acurácia",
+   "texto": "0,8085",
+   "arquivo": 0.8085423216016262,
+   "arredondado": "0,8085",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 17",
+   "modelo": "SVM linear ±7",
+   "campo": "F1-macro",
+   "texto": "0,7486",
+   "arquivo": 0.7486438166774155,
+   "arredondado": "0,7486",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 17",
+   "modelo": "SVM linear ±7",
+   "campo": "κ",
+   "texto": "0,7410",
+   "arquivo": 0.740965017094886,
+   "arredondado": "0,7410",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 17",
+   "modelo": "SVM linear ±7",
+   "campo": "F1 N1",
+   "texto": "0,4309",
+   "arquivo": 0.4309116809116809,
+   "arredondado": "0,4309",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 17",
+   "modelo": "SVM RBF ±7",
+   "campo": "Acurácia",
+   "texto": "0,7979",
+   "arquivo": 0.7978821471624081,
+   "arredondado": "0,7979",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 17",
+   "modelo": "SVM RBF ±7",
+   "campo": "F1-macro",
+   "texto": "0,7475",
+   "arquivo": 0.7475072760396587,
+   "arredondado": "0,7475",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 17",
+   "modelo": "SVM RBF ±7",
+   "campo": "κ",
+   "texto": "0,7298",
+   "arquivo": 0.7298016053013334,
+   "arredondado": "0,7298",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 17",
+   "modelo": "SVM RBF ±7",
+   "campo": "F1 N1",
+   "texto": "0,4287",
+   "arquivo": 0.42867404108605084,
+   "arredondado": "0,4287",
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 3",
+   "modelo": "W",
+   "campo": "Épocas",
+   "texto": "8.284",
+   "status": "verificar",
+   "src": {
+    "rotulo": "W",
+    "n_epocas": "8284",
+    "percentual": "19.58"
+   }
+  },
+  {
+   "tabela": "Tabela 3",
+   "modelo": "W",
+   "campo": "Percentual (%)",
+   "texto": "19,58",
+   "arquivo": 19.58,
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 3",
+   "modelo": "N1",
+   "campo": "Épocas",
+   "texto": "2.804",
+   "status": "verificar",
+   "src": {
+    "rotulo": "N1",
+    "n_epocas": "2804",
+    "percentual": "6.63"
+   }
+  },
+  {
+   "tabela": "Tabela 3",
+   "modelo": "N1",
+   "campo": "Percentual (%)",
+   "texto": "6,63",
+   "arquivo": 6.63,
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 3",
+   "modelo": "N2",
+   "campo": "Épocas",
+   "texto": "17.799",
+   "status": "verificar",
+   "src": {
+    "rotulo": "N2",
+    "n_epocas": "17799",
+    "percentual": "42.07"
+   }
+  },
+  {
+   "tabela": "Tabela 3",
+   "modelo": "N2",
+   "campo": "Percentual (%)",
+   "texto": "42,07",
+   "arquivo": 42.07,
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 3",
+   "modelo": "N3",
+   "campo": "Épocas",
+   "texto": "5.703",
+   "status": "verificar",
+   "src": {
+    "rotulo": "N3",
+    "n_epocas": "5703",
+    "percentual": "13.48"
+   }
+  },
+  {
+   "tabela": "Tabela 3",
+   "modelo": "N3",
+   "campo": "Percentual (%)",
+   "texto": "13,48",
+   "arquivo": 13.48,
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 3",
+   "modelo": "REM",
+   "campo": "Épocas",
+   "texto": "7.717",
+   "status": "verificar",
+   "src": {
+    "rotulo": "REM",
+    "n_epocas": "7717",
+    "percentual": "18.24"
+   }
+  },
+  {
+   "tabela": "Tabela 3",
+   "modelo": "REM",
+   "campo": "Percentual (%)",
+   "texto": "18,24",
+   "arquivo": 18.24,
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 10",
+   "modelo": "Acurácia",
+   "campo": "Diferença média nas dobras",
+   "texto": "−0,006",
+   "arquivo": -0.006259999999999999,
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 10",
+   "modelo": "Acurácia",
+   "campo": "Wilcoxon (p)",
+   "texto": "0,625",
+   "arquivo": 0.625,
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 10",
+   "modelo": "Acurácia",
+   "campo": "t pareado (p)",
+   "texto": "0,586",
+   "arquivo": 0.5861755485782251,
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 10",
+   "modelo": "Acurácia",
+   "campo": "Diferença global",
+   "texto": "−0,007",
+   "arquivo": -0.006807384120831039,
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 10",
+   "modelo": "F1-macro",
+   "campo": "Diferença média nas dobras",
+   "texto": "+0,038",
+   "arquivo": 0.03815999999999999,
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 10",
+   "modelo": "F1-macro",
+   "campo": "Wilcoxon (p)",
+   "texto": "0,0625",
+   "arquivo": 0.0625,
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 10",
+   "modelo": "F1-macro",
+   "campo": "t pareado (p)",
+   "texto": "0,039",
+   "arquivo": 0.03938288574416646,
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 10",
+   "modelo": "F1-macro",
+   "campo": "Diferença global",
+   "texto": "+0,037",
+   "arquivo": 0.037441429819905614,
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 10",
+   "modelo": "κ de Cohen",
+   "campo": "Diferença média nas dobras",
+   "texto": "−0,001",
+   "arquivo": -0.0005800000000000249,
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 10",
+   "modelo": "κ de Cohen",
+   "campo": "Wilcoxon (p)",
+   "texto": "1,000",
+   "arquivo": 1.0,
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 10",
+   "modelo": "κ de Cohen",
+   "campo": "t pareado (p)",
+   "texto": "0,966",
+   "arquivo": 0.9661684531461798,
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 10",
+   "modelo": "κ de Cohen",
+   "campo": "Diferença global",
+   "texto": "−0,002",
+   "arquivo": -0.0017081290098518442,
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 10",
+   "modelo": "F1 do N1",
+   "campo": "Diferença média nas dobras",
+   "texto": "+0,152",
+   "arquivo": 0.15206,
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 10",
+   "modelo": "F1 do N1",
+   "campo": "Wilcoxon (p)",
+   "texto": "0,0625",
+   "arquivo": 0.0625,
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 10",
+   "modelo": "F1 do N1",
+   "campo": "t pareado (p)",
+   "texto": "0,024",
+   "arquivo": 0.02362467649275481,
+   "status": "ok"
+  },
+  {
+   "tabela": "Tabela 10",
+   "modelo": "F1 do N1",
+   "campo": "Diferença global",
+   "texto": "+0,153",
+   "arquivo": 0.15257574679549957,
+   "status": "ok"
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Sleep-EDF-20 épocas",
+   "texto": 42307,
+   "arquivo": 42307,
+   "fonte": "semana1/resultados.json",
+   "status": "ok"
+  },
+  {
+   "claim": "tempo RF script s",
+   "texto": 66.1,
+   "arquivo": 66.1,
+   "fonte": "semana1/resultados.json",
+   "status": "ok"
+  },
+  {
+   "claim": "tempo SVMs s",
+   "texto": 290.9,
+   "arquivo": 290.9,
+   "fonte": "semana2/resultados.json",
+   "status": "ok"
+  },
+  {
+   "claim": "Sleep-EDF-78 épocas",
+   "texto": 195462,
+   "arquivo": 195462,
+   "fonte": "dados_sleepedf78.json",
+   "status": "ok"
+  },
+  {
+   "claim": "Sleep-EDF-78 noites",
+   "texto": 153,
+   "arquivo": 153,
+   "fonte": "dados_sleepedf78.json",
+   "status": "ok"
+  },
+  {
+   "claim": "Sleep-EDF-78 sujeitos",
+   "texto": 78,
+   "arquivo": 78,
+   "fonte": "dados_sleepedf78.json",
+   "status": "ok"
+  },
+  {
+   "claim": "78 épocas W",
+   "texto": 65935,
+   "arquivo": 65935,
+   "fonte": "dados_sleepedf78.json",
+   "status": "ok"
+  },
+  {
+   "claim": "78 épocas N1",
+   "texto": 21521,
+   "arquivo": 21521,
+   "fonte": "dados_sleepedf78.json",
+   "status": "ok"
+  },
+  {
+   "claim": "78 épocas N2",
+   "texto": 69132,
+   "arquivo": 69132,
+   "fonte": "dados_sleepedf78.json",
+   "status": "ok"
+  },
+  {
+   "claim": "78 épocas N3",
+   "texto": 13039,
+   "arquivo": 13039,
+   "fonte": "dados_sleepedf78.json",
+   "status": "ok"
+  },
+  {
+   "claim": "78 épocas REM",
+   "texto": 25835,
+   "arquivo": 25835,
+   "fonte": "dados_sleepedf78.json",
+   "status": "ok"
+  },
+  {
+   "claim": "FIR amostras",
+   "texto": 1101,
+   "arquivo": 1101,
+   "fonte": "filtro_fir.json",
+   "status": "ok"
+  },
+  {
+   "claim": "FIR duração s",
+   "texto": 11.01,
+   "arquivo": 11.01,
+   "fonte": "filtro_fir.json",
+   "status": "ok"
+  },
+  {
+   "claim": "lacunas 20 movimento",
+   "texto": 61,
+   "arquivo": 61,
+   "fonte": "conta_lacunas.json",
+   "status": "ok"
+  },
+  {
+   "claim": "lacunas 20 trechos",
+   "texto": 57,
+   "arquivo": 57,
+   "fonte": "conta_lacunas.json",
+   "status": "ok"
+  },
+  {
+   "claim": "lacunas 78 movimento",
+   "texto": 128,
+   "arquivo": 128,
+   "fonte": "conta_lacunas.json",
+   "status": "ok"
+  },
+  {
+   "claim": "lacunas 78 sem pontuação",
+   "texto": 160,
+   "arquivo": 160,
+   "fonte": "conta_lacunas.json",
+   "status": "ok"
+  },
+  {
+   "claim": "lacunas 78 trechos",
+   "texto": 140,
+   "arquivo": 140,
+   "fonte": "conta_lacunas.json",
+   "status": "ok"
+  },
+  {
+   "claim": "previsões afetadas ±14",
+   "texto": 1514,
+   "arquivo": 1514,
+   "fonte": "sensibilidade_lacunas.json",
+   "status": "ok"
+  },
+  {
+   "claim": "fração afetadas",
+   "texto": 0.0358,
+   "arquivo": 0.035786040135202216,
+   "fonte": "sensibilidade_lacunas.json",
+   "status": "ok"
+  },
+  {
+   "claim": "CNN params",
+   "texto": 299845,
+   "arquivo": 299845,
+   "fonte": "conta_parametros.json",
+   "status": "ok"
+  },
+  {
+   "claim": "CNN sem cls",
+   "texto": 299200,
+   "arquivo": 299200,
+   "fonte": "conta_parametros.json",
+   "status": "ok"
+  },
+  {
+   "claim": "LSTM params",
+   "texto": 660741,
+   "arquivo": 660741,
+   "fonte": "conta_parametros.json",
+   "status": "ok"
+  },
+  {
+   "claim": "efetivo CNN+LSTM",
+   "texto": 959941,
+   "arquivo": 959941,
+   "fonte": "conta_parametros.json",
+   "status": "ok"
+  },
+  {
+   "claim": "tempos_s registro",
+   "texto": null,
+   "arquivo": {
+    "cnn": [
+     93.95325779914856,
+     56.18775177001953,
+     27.498166799545288,
+     70.24061512947083,
+     48.00750374794006
+    ],
+    "lstm": [
+     62.84329414367676,
+     28.643015146255493,
+     31.924940824508667,
+     32.46739220619202,
+     39.73729920387268
+    ],
+    "total": 511.1583323478699
+   },
+   "fonte": "resultados_cnn_lstm.json",
+   "status": "DIVERGE"
+  }
+ ],
+ "n_ok": 221,
+ "n_diverge": 0
+}

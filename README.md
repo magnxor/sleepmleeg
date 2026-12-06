@@ -56,6 +56,10 @@ Estes scripts não retreinam os modelos. Usam os p-valores e os pesos já salvos
 10. `codigo/avaliacao_janela_central.py` reavalia a CNN+BiLSTM na Sleep-EDF-20 com os mesmos pesos, dobras e semente 42, usando só a previsão central de cada janela de 15 épocas (sem agregar logits sobrepostos). A saída é `resultados/v35/janela_central.json` e `resultados/v35/predicoes_janela_central.npz`. Requer `dados/epocas_brutas_semana2.npz` e os checkpoints em `resultados/semana2/kaggle/` (os pesos não estão neste repositório; as previsões já estão).
 11. `codigo/verifica_delta_f.py` confere que a PSD do SciPy é unilateral e que omitir o fator Δf (0,25 Hz) desloca o logaritmo da potência total. Como log10(0,25) = −0,60206, o valor do código fica 0,60206 acima do logaritmo da potência física.
 
+### Monografia v3.7.1 (acabamento)
+
+Ajustes de redação sobre a redução de tempo (não medida), a ressalva de dependência no Wilcoxon por sujeito, a citação pela tag `v3.7.1` e o alcance do contexto ±2 (modelos clássicos; a BiLSTM usa janela de 15 / ±14 no modo agregado). A instância do modelo confirma 959.941 parâmetros efetivos da CNN+LSTM. A varredura dos números do texto contra `resultados/` não encontrou divergência que pedisse correção. Detalhe em `QA_v3.7.1/CHANGELOG_v3.7.1.md`.
+
 ### Monografia v3.7 (acabamento)
 
 Versão só de redação e conferência, sem experimento novo. Corrige o F1-macro global da Sleep-EDF-78 no texto (0,752 / 0,690 / 0,705, distintos das médias por sujeito 0,709 / 0,630 / 0,661), distingue N1 e N3 nas duas bases, o contexto implícito do filtro FIR de fase zero (até 5,5 s de cada lado, no registro contínuo), as regras `max_features="sqrt"` e `gamma="scale"`, e os ajustes menores da terceira auditoria (legenda da Figura 1, espaçamento dos bins vs. resolução efetiva, logits e softmax da perda, simetria do Wilcoxon, famílias do Holm). Scripts: `codigo/confere_matrizes_confusao.py`, `codigo/confere_dois.py`. Detalhe em `QA_v3.7/CHANGELOG_v3.7.md`.
